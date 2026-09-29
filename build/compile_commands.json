@@ -1,0 +1,20 @@
+[
+{
+  "directory": "/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I\"/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/vyuplusplus_autogen/include\" -isystem /usr/include/qt6/QtCore -isystem /usr/include/qt6 -isystem /usr/lib64/qt6/mkspecs/linux-g++ -isystem /usr/include/qt6/QtWidgets -isystem /usr/include/qt6/QtGui -g -std=gnu++17 -o CMakeFiles/vyuplusplus.dir/vyuplusplus_autogen/mocs_compilation.cpp.o -c \"/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/vyuplusplus_autogen/mocs_compilation.cpp\"",
+  "file": "/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/vyuplusplus_autogen/mocs_compilation.cpp",
+  "output": "CMakeFiles/vyuplusplus.dir/vyuplusplus_autogen/mocs_compilation.cpp.o"
+},
+{
+  "directory": "/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I\"/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/vyuplusplus_autogen/include\" -isystem /usr/include/qt6/QtCore -isystem /usr/include/qt6 -isystem /usr/lib64/qt6/mkspecs/linux-g++ -isystem /usr/include/qt6/QtWidgets -isystem /usr/include/qt6/QtGui -g -std=gnu++17 -o CMakeFiles/vyuplusplus.dir/main.cpp.o -c \"/home/S4MMY/Project/C++ Mini Project/vyuplusplus/main.cpp\"",
+  "file": "/home/S4MMY/Project/C++ Mini Project/vyuplusplus/main.cpp",
+  "output": "CMakeFiles/vyuplusplus.dir/main.cpp.o"
+},
+{
+  "directory": "/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I\"/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/vyuplusplus_autogen/include\" -isystem /usr/include/qt6/QtCore -isystem /usr/include/qt6 -isystem /usr/lib64/qt6/mkspecs/linux-g++ -isystem /usr/include/qt6/QtWidgets -isystem /usr/include/qt6/QtGui -g -std=gnu++17 -o CMakeFiles/vyuplusplus.dir/MainWindow.cpp.o -c \"/home/S4MMY/Project/C++ Mini Project/vyuplusplus/MainWindow.cpp\"",
+  "file": "/home/S4MMY/Project/C++ Mini Project/vyuplusplus/MainWindow.cpp",
+  "output": "CMakeFiles/vyuplusplus.dir/MainWindow.cpp.o"
+}
+]
