@@ -50,6 +50,16 @@ MainWindow::MainWindow(QWidget *parent)
             &QPushButton::clicked,
             this,
             &MainWindow::handleAddAnnotation);
+
+    connect(ui->setStartButton,
+            &QPushButton::clicked,
+            this,
+            &MainWindow::setStartTime);
+
+    connect(ui->setEndButton,
+            &QPushButton::clicked,
+            this,
+            &MainWindow::setEndTime);
 }
 
 MainWindow::~MainWindow()
@@ -131,6 +141,52 @@ void MainWindow::updatePosition(qint64 position)
 void MainWindow::updateDuration(qint64 duration)
 {
     ui->seekSlider->setRange(0, static_cast<int>(duration));
+}
+
+// Helper function (agar pehle se nahi hai)
+QString formatTimestamp(qint64 position)
+{
+    qint64 totalSeconds = position / 1000;
+    qint64 hours = totalSeconds / 3600;
+    qint64 minutes = (totalSeconds % 3600) / 60;
+    qint64 seconds = totalSeconds % 60;
+    qint64 milliseconds = position % 1000;
+
+    if (hours > 0) {
+        return QString("%1:%2:%3")
+            .arg(hours, 2, 10, QChar('0'))
+            .arg(minutes, 2, 10, QChar('0'))
+            .arg(seconds, 2, 10, QChar('0'));
+    } else {
+        return QString("%1:%2.%3")
+            .arg(minutes, 2, 10, QChar('0'))
+            .arg(seconds, 2, 10, QChar('0'))
+            .arg(milliseconds, 3, 10, QChar('0'));
+    }
+}
+
+void MainWindow::setStartTime()
+{
+    currentStartTime = videoPlayer->position();
+}
+
+void MainWindow::setEndTime()
+{
+    currentEndTime = videoPlayer->position();
+}
+
+void MainWindow::handleAddAnnotation()
+{
+    if (currentEndTime < currentStartTime) {
+        currentEndTime = currentStartTime;
+    }
+    QString startStr = formatTimestamp(currentStartTime);
+    QString endStr = formatTimestamp(currentEndTime);
+    int row = ui->annotationTable->rowCount();
+    ui->annotationTable->insertRow(row);
+    ui->annotationTable->setItem(row, 0, new QTableWidgetItem("Annotation " + QString::number(row + 1)));
+    ui->annotationTable->setItem(row, 1, new QTableWidgetItem(startStr));
+    ui->annotationTable->setItem(row, 2, new QTableWidgetItem(endStr));
 }
 
 void MainWindow::handleAddAnnotation()
