@@ -2,6 +2,7 @@
 #include "ui_mainwindow.h"
 
 #include <QFileDialog>
+#include <QSlider>
 
 MainWindow::MainWindow(QWidget *parent)
     : QMainWindow(parent)
@@ -10,7 +11,7 @@ MainWindow::MainWindow(QWidget *parent)
 {
     ui->setupUi(this);
 
-    // Use the QVideoWidget already created in Qt Designer
+    //  QVideoWidget already created in Qt Designer
     videoPlayer->setVideoOutput(ui->videoDisplay);
 
     // Open Video menu/action
@@ -31,9 +32,17 @@ MainWindow::MainWindow(QWidget *parent)
             &MainWindow::stopVideo);
 
     connect(ui->seekSlider,
-            &QSlider::sliderMoved,
+            &QSlider::sliderPressed,
             this,
-            &MainWindow::seekVideo);
+            [this]() { m_isSeeking = true; });
+
+    connect(ui->seekSlider,
+            &QSlider::sliderReleased,
+            this,
+            [this]() {
+                m_isSeeking = false;
+                seekVideo(ui->seekSlider->value());
+            });
 
     // Update slider while video plays
     connect(videoPlayer,
@@ -45,6 +54,22 @@ MainWindow::MainWindow(QWidget *parent)
         &VideoPlayer::durationChanged,
         this,
         &MainWindow::updateDuration);
+
+    connect(videoPlayer,
+        &VideoPlayer::playingChanged,
+        this,
+        [this](bool playing) {
+            ui->playButton->setText(playing ? "⏸" : "▶");
+        });
+
+    connect(videoPlayer,
+        &VideoPlayer::errorOccurred,
+        this,
+        [this](const QString &message) {
+            statusBar()->showMessage(message, 5000);
+        });
+
+    ui->seekSlider->setEnabled(false);
 }
 
 MainWindow::~MainWindow()
@@ -64,25 +89,16 @@ void MainWindow::openVideo()
     if (fileName.isEmpty())
         return;
 
-    videoPlayer->loadVideo(fileName);
+    if (!videoPlayer->loadVideo(fileName))
+        statusBar()->showMessage("Unable to open the selected video file.", 5000);
 }
 
 void MainWindow::togglePlayPause()
 {
-    static bool playing = false;
-
-    if (playing)
-    {
+    if (videoPlayer->isPlaying())
         videoPlayer->pause();
-        ui->playButton->setText("▶");
-    }
     else
-    {
         videoPlayer->play();
-        ui->playButton->setText("⏸");
-    }
-
-    playing = !playing;
 }
 
 void MainWindow::stopVideo()
@@ -100,18 +116,29 @@ void MainWindow::seekVideo(int position)
 
 void MainWindow::updatePosition(qint64 position)
 {
-    ui->seekSlider->setValue(static_cast<int>(position));
+    if (!m_isSeeking)
+        ui->seekSlider->setValue(static_cast<int>(position));
 
-    qint64 seconds = position / 1000;
+    updateTimestamp();
+}
+
+void MainWindow::updateTimestamp()
+{
+    const qint64 positionSeconds = videoPlayer->position() / 1000;
+    const qint64 durationSeconds = videoPlayer->duration() / 1000;
+    const auto formatTime = [](qint64 seconds) {
+        return QString("%1:%2")
+            .arg(seconds / 60, 2, 10, QChar('0'))
+            .arg(seconds % 60, 2, 10, QChar('0'));
+    };
 
     ui->timestampLabel->setText(
-        QString("%1:%2")
-            .arg(seconds / 60, 2, 10, QChar('0'))
-            .arg(seconds % 60, 2, 10, QChar('0'))
-    );
+        QString("%1 / %2").arg(formatTime(positionSeconds), formatTime(durationSeconds)));
 }
 
 void MainWindow::updateDuration(qint64 duration)
 {
     ui->seekSlider->setRange(0, static_cast<int>(duration));
+    ui->seekSlider->setEnabled(duration > 0);
+    updateTimestamp();
 }

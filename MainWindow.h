@@ -26,6 +26,7 @@ private slots:
     void togglePlayPause();
     void stopVideo();
     void seekVideo(int position);
+    void updateTimestamp();
     void updatePosition(qint64 position);
     void updateDuration(qint64 duration);
 
@@ -33,6 +34,7 @@ private:
     Ui::MainWindow *ui;
 
     VideoPlayer *videoPlayer;
+    bool m_isSeeking = false;
 };
 
 #endif

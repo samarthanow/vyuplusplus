@@ -1,5 +1,6 @@
 #include "VideoPlayer.h"
 
+#include <QFileInfo>
 #include <QUrl>
 
 VideoPlayer::VideoPlayer(QObject *parent)
@@ -19,6 +20,20 @@ VideoPlayer::VideoPlayer(QObject *parent)
             &QMediaPlayer::durationChanged,
             this,
             &VideoPlayer::durationChanged);
+
+    connect(m_mediaPlayer,
+            &QMediaPlayer::playbackStateChanged,
+            this,
+            [this](QMediaPlayer::PlaybackState state) {
+                emit playingChanged(state == QMediaPlayer::PlayingState);
+            });
+
+    connect(m_mediaPlayer,
+            &QMediaPlayer::errorOccurred,
+            this,
+            [this](QMediaPlayer::Error, const QString &message) {
+                emit errorOccurred(message);
+            });
 }
 
 
@@ -29,6 +44,10 @@ void VideoPlayer::setVideoOutput(QVideoWidget *videoWidget)
 
 bool VideoPlayer::loadVideo(const QString &filePath)
 {
+    const QFileInfo fileInfo(filePath);
+    if (!fileInfo.exists() || !fileInfo.isFile())
+        return false;
+
     m_mediaPlayer->setSource(QUrl::fromLocalFile(filePath));
     return true;
 }
@@ -50,7 +69,19 @@ void VideoPlayer::stop()
 
 void VideoPlayer::seek(qint64 position)
 {
+    if (m_mediaPlayer->source().isEmpty() || !m_mediaPlayer->isSeekable())
+        return;
+
+    position = qMax<qint64>(0, position);
+    if (m_mediaPlayer->duration() > 0)
+        position = qMin(position, m_mediaPlayer->duration());
+
     m_mediaPlayer->setPosition(position);
+}
+
+bool VideoPlayer::isPlaying() const
+{
+    return m_mediaPlayer->playbackState() == QMediaPlayer::PlayingState;
 }
 
 qint64 VideoPlayer::position() const

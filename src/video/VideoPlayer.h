@@ -23,12 +23,15 @@ public:
     void stop();
     void seek(qint64 position);
 
+    bool isPlaying() const;
     qint64 position() const;
     qint64 duration() const;
 
 signals:
     void positionChanged(qint64 position);
     void durationChanged(qint64 duration);
+    void playingChanged(bool playing);
+    void errorOccurred(const QString &message);
 
 private:
     QMediaPlayer *m_mediaPlayer;

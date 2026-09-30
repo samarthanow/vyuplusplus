@@ -43,7 +43,11 @@ template <> constexpr inline auto VideoPlayer::qt_create_metaobjectdata<qt_meta_
         "",
         "position",
         "durationChanged",
-        "duration"
+        "duration",
+        "playingChanged",
+        "playing",
+        "errorOccurred",
+        "message"
     };
 
     QtMocHelpers::UintData qt_methods {
@@ -54,6 +58,14 @@ template <> constexpr inline auto VideoPlayer::qt_create_metaobjectdata<qt_meta_
         // Signal 'durationChanged'
         QtMocHelpers::SignalData<void(qint64)>(4, 2, QMC::AccessPublic, QMetaType::Void, {{
             { QMetaType::LongLong, 5 },
+        }}),
+        // Signal 'playingChanged'
+        QtMocHelpers::SignalData<void(bool)>(6, 2, QMC::AccessPublic, QMetaType::Void, {{
+            { QMetaType::Bool, 7 },
+        }}),
+        // Signal 'errorOccurred'
+        QtMocHelpers::SignalData<void(const QString &)>(8, 2, QMC::AccessPublic, QMetaType::Void, {{
+            { QMetaType::QString, 9 },
         }}),
     };
     QtMocHelpers::UintData qt_properties {
@@ -80,6 +92,8 @@ void VideoPlayer::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id,
         switch (_id) {
         case 0: _t->positionChanged((*reinterpret_cast<std::add_pointer_t<qint64>>(_a[1]))); break;
         case 1: _t->durationChanged((*reinterpret_cast<std::add_pointer_t<qint64>>(_a[1]))); break;
+        case 2: _t->playingChanged((*reinterpret_cast<std::add_pointer_t<bool>>(_a[1]))); break;
+        case 3: _t->errorOccurred((*reinterpret_cast<std::add_pointer_t<QString>>(_a[1]))); break;
         default: ;
         }
     }
@@ -87,6 +101,10 @@ void VideoPlayer::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id,
         if (QtMocHelpers::indexOfMethod<void (VideoPlayer::*)(qint64 )>(_a, &VideoPlayer::positionChanged, 0))
             return;
         if (QtMocHelpers::indexOfMethod<void (VideoPlayer::*)(qint64 )>(_a, &VideoPlayer::durationChanged, 1))
+            return;
+        if (QtMocHelpers::indexOfMethod<void (VideoPlayer::*)(bool )>(_a, &VideoPlayer::playingChanged, 2))
+            return;
+        if (QtMocHelpers::indexOfMethod<void (VideoPlayer::*)(const QString & )>(_a, &VideoPlayer::errorOccurred, 3))
             return;
     }
 }
@@ -110,14 +128,14 @@ int VideoPlayer::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
     if (_id < 0)
         return _id;
     if (_c == QMetaObject::InvokeMetaMethod) {
-        if (_id < 2)
+        if (_id < 4)
             qt_static_metacall(this, _c, _id, _a);
-        _id -= 2;
+        _id -= 4;
     }
     if (_c == QMetaObject::RegisterMethodArgumentMetaType) {
-        if (_id < 2)
+        if (_id < 4)
             *reinterpret_cast<QMetaType *>(_a[0]) = QMetaType();
-        _id -= 2;
+        _id -= 4;
     }
     return _id;
 }
@@ -132,5 +150,17 @@ void VideoPlayer::positionChanged(qint64 _t1)
 void VideoPlayer::durationChanged(qint64 _t1)
 {
     QMetaObject::activate<void>(this, &staticMetaObject, 1, nullptr, _t1);
+}
+
+// SIGNAL 2
+void VideoPlayer::playingChanged(bool _t1)
+{
+    QMetaObject::activate<void>(this, &staticMetaObject, 2, nullptr, _t1);
+}
+
+// SIGNAL 3
+void VideoPlayer::errorOccurred(const QString & _t1)
+{
+    QMetaObject::activate<void>(this, &staticMetaObject, 3, nullptr, _t1);
 }
 QT_WARNING_POP

@@ -433,4 +433,5 @@ CMakeFiles/vyuplusplus.dir/MainWindow.cpp.o: \
  /usr/include/c++/16/bits/fs_dir.h /usr/include/c++/16/bits/fs_ops.h \
  /usr/include/qt6/QtCore/qdatetime.h /usr/include/qt6/QtCore/qcalendar.h \
  /usr/include/qt6/QtCore/qfile.h /usr/include/qt6/QtCore/qfileinfo.h \
- /usr/include/qt6/QtCore/qtimezone.h /usr/include/qt6/QtWidgets/qdialog.h
+ /usr/include/qt6/QtCore/qtimezone.h /usr/include/qt6/QtWidgets/qdialog.h \
+ /usr/include/qt6/QtWidgets/QSlider
