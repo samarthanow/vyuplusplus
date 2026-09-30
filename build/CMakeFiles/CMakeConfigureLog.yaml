@@ -20,6 +20,8 @@ events:
     names:
       - "uname"
     candidate_directories:
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/"
       - "/home/S4MMY/anaconda3/bin/"
       - "/home/S4MMY/anaconda3/condabin/"
       - "/home/S4MMY/.local/bin/"
@@ -29,6 +31,8 @@ events:
       - "/bin/"
       - "/home/S4MMY/.spicetify/"
     searched_directories:
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/uname"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/uname"
       - "/home/S4MMY/anaconda3/bin/uname"
       - "/home/S4MMY/anaconda3/condabin/uname"
       - "/home/S4MMY/.local/bin/uname"
@@ -37,6 +41,8 @@ events:
     found: "/usr/bin/uname"
     search_context:
       ENV{PATH}:
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/home/S4MMY/anaconda3/bin"
         - "/home/S4MMY/anaconda3/condabin"
         - "/home/S4MMY/.local/bin"
@@ -44,6 +50,8 @@ events:
         - "/usr/local/bin"
         - "/usr/bin"
         - "/bin"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
@@ -78,6 +86,8 @@ events:
       - "make"
       - "smake"
     candidate_directories:
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/"
       - "/home/S4MMY/anaconda3/bin/"
       - "/home/S4MMY/anaconda3/condabin/"
       - "/home/S4MMY/.local/bin/"
@@ -87,6 +97,8 @@ events:
       - "/bin/"
       - "/home/S4MMY/.spicetify/"
     searched_directories:
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/gmake"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/gmake"
       - "/home/S4MMY/anaconda3/bin/gmake"
       - "/home/S4MMY/anaconda3/condabin/gmake"
       - "/home/S4MMY/.local/bin/gmake"
@@ -95,6 +107,8 @@ events:
     found: "/usr/bin/gmake"
     search_context:
       ENV{PATH}:
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/home/S4MMY/anaconda3/bin"
         - "/home/S4MMY/anaconda3/condabin"
         - "/home/S4MMY/.local/bin"
@@ -102,6 +116,8 @@ events:
         - "/usr/local/bin"
         - "/usr/bin"
         - "/bin"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
@@ -137,6 +153,8 @@ events:
       - "icx"
       - "clang++"
     candidate_directories:
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/"
       - "/home/S4MMY/anaconda3/bin/"
       - "/home/S4MMY/anaconda3/condabin/"
       - "/home/S4MMY/.local/bin/"
@@ -146,6 +164,8 @@ events:
       - "/bin/"
       - "/home/S4MMY/.spicetify/"
     searched_directories:
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/c++"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/c++"
       - "/home/S4MMY/anaconda3/bin/c++"
       - "/home/S4MMY/anaconda3/condabin/c++"
       - "/home/S4MMY/.local/bin/c++"
@@ -154,6 +174,8 @@ events:
     found: "/usr/bin/c++"
     search_context:
       ENV{PATH}:
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/home/S4MMY/anaconda3/bin"
         - "/home/S4MMY/anaconda3/condabin"
         - "/home/S4MMY/.local/bin"
@@ -161,6 +183,8 @@ events:
         - "/usr/local/bin"
         - "/usr/bin"
         - "/bin"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
@@ -194,6 +218,8 @@ events:
     found: "/usr/share/cmake/Modules/CMakeCXXCompilerId.cpp.in"
     search_context:
       ENV{PATH}:
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/home/S4MMY/anaconda3/bin"
         - "/home/S4MMY/anaconda3/condabin"
         - "/home/S4MMY/.local/bin"
@@ -201,6 +227,8 @@ events:
         - "/usr/local/bin"
         - "/usr/bin"
         - "/bin"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
@@ -250,6 +278,8 @@ events:
       - "ar"
     candidate_directories:
       - "/usr/bin/"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/"
       - "/home/S4MMY/anaconda3/bin/"
       - "/home/S4MMY/anaconda3/condabin/"
       - "/home/S4MMY/.local/bin/"
@@ -260,6 +290,8 @@ events:
     found: "/usr/bin/ar"
     search_context:
       ENV{PATH}:
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/home/S4MMY/anaconda3/bin"
         - "/home/S4MMY/anaconda3/condabin"
         - "/home/S4MMY/.local/bin"
@@ -267,6 +299,8 @@ events:
         - "/usr/local/bin"
         - "/usr/bin"
         - "/bin"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
@@ -294,6 +328,8 @@ events:
       - "ranlib"
     candidate_directories:
       - "/usr/bin/"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/"
       - "/home/S4MMY/anaconda3/bin/"
       - "/home/S4MMY/anaconda3/condabin/"
       - "/home/S4MMY/.local/bin/"
@@ -304,6 +340,8 @@ events:
     found: "/usr/bin/ranlib"
     search_context:
       ENV{PATH}:
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/home/S4MMY/anaconda3/bin"
         - "/home/S4MMY/anaconda3/condabin"
         - "/home/S4MMY/.local/bin"
@@ -311,6 +349,8 @@ events:
         - "/usr/local/bin"
         - "/usr/bin"
         - "/bin"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
@@ -338,6 +378,8 @@ events:
       - "strip"
     candidate_directories:
       - "/usr/bin/"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/"
       - "/home/S4MMY/anaconda3/bin/"
       - "/home/S4MMY/anaconda3/condabin/"
       - "/home/S4MMY/.local/bin/"
@@ -348,6 +390,8 @@ events:
     found: "/usr/bin/strip"
     search_context:
       ENV{PATH}:
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/home/S4MMY/anaconda3/bin"
         - "/home/S4MMY/anaconda3/condabin"
         - "/home/S4MMY/.local/bin"
@@ -355,6 +399,8 @@ events:
         - "/usr/local/bin"
         - "/usr/bin"
         - "/bin"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
@@ -382,6 +428,8 @@ events:
       - "ld"
     candidate_directories:
       - "/usr/bin/"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/"
       - "/home/S4MMY/anaconda3/bin/"
       - "/home/S4MMY/anaconda3/condabin/"
       - "/home/S4MMY/.local/bin/"
@@ -392,6 +440,8 @@ events:
     found: "/usr/bin/ld"
     search_context:
       ENV{PATH}:
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/home/S4MMY/anaconda3/bin"
         - "/home/S4MMY/anaconda3/condabin"
         - "/home/S4MMY/.local/bin"
@@ -399,6 +449,8 @@ events:
         - "/usr/local/bin"
         - "/usr/bin"
         - "/bin"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
@@ -426,6 +478,8 @@ events:
       - "nm"
     candidate_directories:
       - "/usr/bin/"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/"
       - "/home/S4MMY/anaconda3/bin/"
       - "/home/S4MMY/anaconda3/condabin/"
       - "/home/S4MMY/.local/bin/"
@@ -436,6 +490,8 @@ events:
     found: "/usr/bin/nm"
     search_context:
       ENV{PATH}:
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/home/S4MMY/anaconda3/bin"
         - "/home/S4MMY/anaconda3/condabin"
         - "/home/S4MMY/.local/bin"
@@ -443,6 +499,8 @@ events:
         - "/usr/local/bin"
         - "/usr/bin"
         - "/bin"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
@@ -470,6 +528,8 @@ events:
       - "objdump"
     candidate_directories:
       - "/usr/bin/"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/"
       - "/home/S4MMY/anaconda3/bin/"
       - "/home/S4MMY/anaconda3/condabin/"
       - "/home/S4MMY/.local/bin/"
@@ -480,6 +540,8 @@ events:
     found: "/usr/bin/objdump"
     search_context:
       ENV{PATH}:
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/home/S4MMY/anaconda3/bin"
         - "/home/S4MMY/anaconda3/condabin"
         - "/home/S4MMY/.local/bin"
@@ -487,6 +549,8 @@ events:
         - "/usr/local/bin"
         - "/usr/bin"
         - "/bin"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
@@ -514,6 +578,8 @@ events:
       - "objcopy"
     candidate_directories:
       - "/usr/bin/"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/"
       - "/home/S4MMY/anaconda3/bin/"
       - "/home/S4MMY/anaconda3/condabin/"
       - "/home/S4MMY/.local/bin/"
@@ -524,6 +590,8 @@ events:
     found: "/usr/bin/objcopy"
     search_context:
       ENV{PATH}:
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/home/S4MMY/anaconda3/bin"
         - "/home/S4MMY/anaconda3/condabin"
         - "/home/S4MMY/.local/bin"
@@ -531,6 +599,8 @@ events:
         - "/usr/local/bin"
         - "/usr/bin"
         - "/bin"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
@@ -558,6 +628,8 @@ events:
       - "readelf"
     candidate_directories:
       - "/usr/bin/"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/"
       - "/home/S4MMY/anaconda3/bin/"
       - "/home/S4MMY/anaconda3/condabin/"
       - "/home/S4MMY/.local/bin/"
@@ -568,6 +640,8 @@ events:
     found: "/usr/bin/readelf"
     search_context:
       ENV{PATH}:
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/home/S4MMY/anaconda3/bin"
         - "/home/S4MMY/anaconda3/condabin"
         - "/home/S4MMY/.local/bin"
@@ -575,6 +649,8 @@ events:
         - "/usr/local/bin"
         - "/usr/bin"
         - "/bin"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
@@ -602,6 +678,8 @@ events:
       - "dlltool"
     candidate_directories:
       - "/usr/bin/"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/"
       - "/home/S4MMY/anaconda3/bin/"
       - "/home/S4MMY/anaconda3/condabin/"
       - "/home/S4MMY/.local/bin/"
@@ -611,6 +689,8 @@ events:
       - "/home/S4MMY/.spicetify/"
     searched_directories:
       - "/usr/bin/dlltool"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/dlltool"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/dlltool"
       - "/home/S4MMY/anaconda3/bin/dlltool"
       - "/home/S4MMY/anaconda3/condabin/dlltool"
       - "/home/S4MMY/.local/bin/dlltool"
@@ -621,6 +701,8 @@ events:
     found: false
     search_context:
       ENV{PATH}:
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/home/S4MMY/anaconda3/bin"
         - "/home/S4MMY/anaconda3/condabin"
         - "/home/S4MMY/.local/bin"
@@ -628,6 +710,8 @@ events:
         - "/usr/local/bin"
         - "/usr/bin"
         - "/bin"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
@@ -655,6 +739,8 @@ events:
       - "addr2line"
     candidate_directories:
       - "/usr/bin/"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/"
       - "/home/S4MMY/anaconda3/bin/"
       - "/home/S4MMY/anaconda3/condabin/"
       - "/home/S4MMY/.local/bin/"
@@ -665,6 +751,8 @@ events:
     found: "/usr/bin/addr2line"
     search_context:
       ENV{PATH}:
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/home/S4MMY/anaconda3/bin"
         - "/home/S4MMY/anaconda3/condabin"
         - "/home/S4MMY/.local/bin"
@@ -672,6 +760,8 @@ events:
         - "/usr/local/bin"
         - "/usr/bin"
         - "/bin"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
@@ -699,6 +789,8 @@ events:
       - "tapi"
     candidate_directories:
       - "/usr/bin/"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/"
       - "/home/S4MMY/anaconda3/bin/"
       - "/home/S4MMY/anaconda3/condabin/"
       - "/home/S4MMY/.local/bin/"
@@ -708,6 +800,8 @@ events:
       - "/home/S4MMY/.spicetify/"
     searched_directories:
       - "/usr/bin/tapi"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/tapi"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/tapi"
       - "/home/S4MMY/anaconda3/bin/tapi"
       - "/home/S4MMY/anaconda3/condabin/tapi"
       - "/home/S4MMY/.local/bin/tapi"
@@ -718,6 +812,8 @@ events:
     found: false
     search_context:
       ENV{PATH}:
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/home/S4MMY/anaconda3/bin"
         - "/home/S4MMY/anaconda3/condabin"
         - "/home/S4MMY/.local/bin"
@@ -725,6 +821,8 @@ events:
         - "/usr/local/bin"
         - "/usr/bin"
         - "/bin"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
@@ -755,6 +853,8 @@ events:
       - "gcc-ar"
     candidate_directories:
       - "/usr/bin/"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/"
       - "/home/S4MMY/anaconda3/bin/"
       - "/home/S4MMY/anaconda3/condabin/"
       - "/home/S4MMY/.local/bin/"
@@ -764,6 +864,8 @@ events:
       - "/home/S4MMY/.spicetify/"
     searched_directories:
       - "/usr/bin/gcc-ar-16.2"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ar-16.2"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/gcc-ar-16.2"
       - "/home/S4MMY/anaconda3/bin/gcc-ar-16.2"
       - "/home/S4MMY/anaconda3/condabin/gcc-ar-16.2"
       - "/home/S4MMY/.local/bin/gcc-ar-16.2"
@@ -772,6 +874,8 @@ events:
       - "/bin/gcc-ar-16.2"
       - "/home/S4MMY/.spicetify/gcc-ar-16.2"
       - "/usr/bin/gcc-ar-16"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ar-16"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/gcc-ar-16"
       - "/home/S4MMY/anaconda3/bin/gcc-ar-16"
       - "/home/S4MMY/anaconda3/condabin/gcc-ar-16"
       - "/home/S4MMY/.local/bin/gcc-ar-16"
@@ -780,6 +884,8 @@ events:
       - "/bin/gcc-ar-16"
       - "/home/S4MMY/.spicetify/gcc-ar-16"
       - "/usr/bin/gcc-ar16"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ar16"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/gcc-ar16"
       - "/home/S4MMY/anaconda3/bin/gcc-ar16"
       - "/home/S4MMY/anaconda3/condabin/gcc-ar16"
       - "/home/S4MMY/.local/bin/gcc-ar16"
@@ -790,6 +896,8 @@ events:
     found: "/usr/bin/gcc-ar"
     search_context:
       ENV{PATH}:
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/home/S4MMY/anaconda3/bin"
         - "/home/S4MMY/anaconda3/condabin"
         - "/home/S4MMY/.local/bin"
@@ -797,6 +905,8 @@ events:
         - "/usr/local/bin"
         - "/usr/bin"
         - "/bin"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
@@ -827,6 +937,8 @@ events:
       - "gcc-ranlib"
     candidate_directories:
       - "/usr/bin/"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/"
       - "/home/S4MMY/anaconda3/bin/"
       - "/home/S4MMY/anaconda3/condabin/"
       - "/home/S4MMY/.local/bin/"
@@ -836,6 +948,8 @@ events:
       - "/home/S4MMY/.spicetify/"
     searched_directories:
       - "/usr/bin/gcc-ranlib-16.2"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ranlib-16.2"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/gcc-ranlib-16.2"
       - "/home/S4MMY/anaconda3/bin/gcc-ranlib-16.2"
       - "/home/S4MMY/anaconda3/condabin/gcc-ranlib-16.2"
       - "/home/S4MMY/.local/bin/gcc-ranlib-16.2"
@@ -844,6 +958,8 @@ events:
       - "/bin/gcc-ranlib-16.2"
       - "/home/S4MMY/.spicetify/gcc-ranlib-16.2"
       - "/usr/bin/gcc-ranlib-16"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ranlib-16"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/gcc-ranlib-16"
       - "/home/S4MMY/anaconda3/bin/gcc-ranlib-16"
       - "/home/S4MMY/anaconda3/condabin/gcc-ranlib-16"
       - "/home/S4MMY/.local/bin/gcc-ranlib-16"
@@ -852,6 +968,8 @@ events:
       - "/bin/gcc-ranlib-16"
       - "/home/S4MMY/.spicetify/gcc-ranlib-16"
       - "/usr/bin/gcc-ranlib16"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ranlib16"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/gcc-ranlib16"
       - "/home/S4MMY/anaconda3/bin/gcc-ranlib16"
       - "/home/S4MMY/anaconda3/condabin/gcc-ranlib16"
       - "/home/S4MMY/.local/bin/gcc-ranlib16"
@@ -862,6 +980,8 @@ events:
     found: "/usr/bin/gcc-ranlib"
     search_context:
       ENV{PATH}:
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/home/S4MMY/anaconda3/bin"
         - "/home/S4MMY/anaconda3/condabin"
         - "/home/S4MMY/.local/bin"
@@ -869,6 +989,8 @@ events:
         - "/usr/local/bin"
         - "/usr/bin"
         - "/bin"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
@@ -884,8 +1006,8 @@ events:
     checks:
       - "Detecting CXX compiler ABI info"
     directories:
-      source: "/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/CMakeScratch/TryCompile-Z6qJBv"
-      binary: "/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/CMakeScratch/TryCompile-Z6qJBv"
+      source: "/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/CMakeScratch/TryCompile-jOhPQy"
+      binary: "/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/CMakeScratch/TryCompile-jOhPQy"
     cmakeVariables:
       CMAKE_CXX_FLAGS: ""
       CMAKE_CXX_FLAGS_DEBUG: "-g"
@@ -896,13 +1018,13 @@ events:
       variable: "CMAKE_CXX_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: '/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/CMakeScratch/TryCompile-Z6qJBv'
+        Change Dir: '/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/CMakeScratch/TryCompile-jOhPQy'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_473cc/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_473cc.dir/build.make CMakeFiles/cmTC_473cc.dir/build
-        gmake[1]: Entering directory '/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/CMakeScratch/TryCompile-Z6qJBv'
-        Building CXX object CMakeFiles/cmTC_473cc.dir/CMakeCXXCompilerABI.cpp.o
-        /usr/bin/c++   -v -o CMakeFiles/cmTC_473cc.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_f4957/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_f4957.dir/build.make CMakeFiles/cmTC_f4957.dir/build
+        gmake[1]: Entering directory '/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/CMakeScratch/TryCompile-jOhPQy'
+        Building CXX object CMakeFiles/cmTC_f4957.dir/CMakeCXXCompilerABI.cpp.o
+        /usr/bin/c++   -v -o CMakeFiles/cmTC_f4957.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp
         Using built-in specs.
         COLLECT_GCC=/usr/bin/c++
         OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
@@ -912,8 +1034,8 @@ events:
         Thread model: posix
         Supported LTO compression algorithms: zlib zstd
         gcc version 16.2.1 20260819 (Red Hat 16.2.1-2) (GCC) 
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_473cc.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-mtls-dialect=gnu2' '-dumpdir' 'CMakeFiles/cmTC_473cc.dir/'
-         /usr/libexec/gcc/x86_64-redhat-linux/16/cc1plus -quiet -v -D_GNU_SOURCE /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_473cc.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -mtls-dialect=gnu2 -version -o /tmp/ccyDwwxD.s
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_f4957.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-mtls-dialect=gnu2' '-dumpdir' 'CMakeFiles/cmTC_f4957.dir/'
+         /usr/libexec/gcc/x86_64-redhat-linux/16/cc1plus -quiet -v -D_GNU_SOURCE /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_f4957.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -mtls-dialect=gnu2 -version -o /tmp/ccUT7jIl.s
         GNU C++20 (GCC) version 16.2.1 20260819 (Red Hat 16.2.1-2) (x86_64-redhat-linux)
         	compiled by GNU C version 16.2.1 20260819 (Red Hat 16.2.1-2), GMP version 6.3.0, MPFR version 4.2.2, MPC version 1.4.1, isl version isl-0.24-GMP
         
@@ -930,14 +1052,14 @@ events:
          /usr/include
         End of search list.
         Compiler executable checksum: 65ab9aa42e0ee60985a3e473fe6610c4
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_473cc.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-mtls-dialect=gnu2' '-dumpdir' 'CMakeFiles/cmTC_473cc.dir/'
-         as -v --64 -o CMakeFiles/cmTC_473cc.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccyDwwxD.s
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_f4957.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-mtls-dialect=gnu2' '-dumpdir' 'CMakeFiles/cmTC_f4957.dir/'
+         as -v --64 -o CMakeFiles/cmTC_f4957.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccUT7jIl.s
         GNU assembler version 2.46.1 (x86_64-redhat-linux) using BFD version version 2.46.1-1.fc44
         COMPILER_PATH=/usr/libexec/gcc/x86_64-redhat-linux/16/:/usr/libexec/gcc/x86_64-redhat-linux/16/:/usr/libexec/gcc/x86_64-redhat-linux/:/usr/lib/gcc/x86_64-redhat-linux/16/:/usr/lib/gcc/x86_64-redhat-linux/
         LIBRARY_PATH=/usr/lib/gcc/x86_64-redhat-linux/16/:/usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/usr/lib/gcc/x86_64-redhat-linux/16/../../../:/lib/:/usr/lib/
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_473cc.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-mtls-dialect=gnu2' '-dumpdir' 'CMakeFiles/cmTC_473cc.dir/CMakeCXXCompilerABI.cpp.'
-        Linking CXX executable cmTC_473cc
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_473cc.dir/link.txt --verbose=1
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_f4957.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-mtls-dialect=gnu2' '-dumpdir' 'CMakeFiles/cmTC_f4957.dir/CMakeCXXCompilerABI.cpp.'
+        Linking CXX executable cmTC_f4957
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_f4957.dir/link.txt --verbose=1
         Using built-in specs.
         COLLECT_GCC=/usr/bin/c++
         COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-redhat-linux/16/lto-wrapper
@@ -950,14 +1072,14 @@ events:
         gcc version 16.2.1 20260819 (Red Hat 16.2.1-2) (GCC) 
         COMPILER_PATH=/usr/libexec/gcc/x86_64-redhat-linux/16/:/usr/libexec/gcc/x86_64-redhat-linux/16/:/usr/libexec/gcc/x86_64-redhat-linux/:/usr/lib/gcc/x86_64-redhat-linux/16/:/usr/lib/gcc/x86_64-redhat-linux/
         LIBRARY_PATH=/usr/lib/gcc/x86_64-redhat-linux/16/:/usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/usr/lib/gcc/x86_64-redhat-linux/16/../../../:/lib/:/usr/lib/
-        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_473cc' '-foffload-options=-l_GCC_stdc++' '-foffload-options=-l_GCC_m' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-mtls-dialect=gnu2' '-dumpdir' 'cmTC_473cc.'
-         /usr/libexec/gcc/x86_64-redhat-linux/16/collect2 -plugin /usr/libexec/gcc/x86_64-redhat-linux/16/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-redhat-linux/16/lto-wrapper -plugin-opt=-fresolution=/tmp/cc1PHyI5.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --no-add-needed --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_473cc /usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crt1.o /usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crti.o /usr/lib/gcc/x86_64-redhat-linux/16/crtbegin.o -L/usr/lib/gcc/x86_64-redhat-linux/16 -L/usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/usr/lib/gcc/x86_64-redhat-linux/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_473cc.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-redhat-linux/16/crtend.o /usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crtn.o
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_f4957' '-foffload-options=-l_GCC_stdc++' '-foffload-options=-l_GCC_m' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-mtls-dialect=gnu2' '-dumpdir' 'cmTC_f4957.'
+         /usr/libexec/gcc/x86_64-redhat-linux/16/collect2 -plugin /usr/libexec/gcc/x86_64-redhat-linux/16/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-redhat-linux/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccdRnkR3.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --no-add-needed --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_f4957 /usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crt1.o /usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crti.o /usr/lib/gcc/x86_64-redhat-linux/16/crtbegin.o -L/usr/lib/gcc/x86_64-redhat-linux/16 -L/usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/usr/lib/gcc/x86_64-redhat-linux/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_f4957.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-redhat-linux/16/crtend.o /usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crtn.o
         collect2 version 16.2.1 20260819 (Red Hat 16.2.1-2)
-        /usr/bin/ld -plugin /usr/libexec/gcc/x86_64-redhat-linux/16/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-redhat-linux/16/lto-wrapper -plugin-opt=-fresolution=/tmp/cc1PHyI5.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --no-add-needed --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_473cc /usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crt1.o /usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crti.o /usr/lib/gcc/x86_64-redhat-linux/16/crtbegin.o -L/usr/lib/gcc/x86_64-redhat-linux/16 -L/usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/usr/lib/gcc/x86_64-redhat-linux/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_473cc.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-redhat-linux/16/crtend.o /usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crtn.o
+        /usr/bin/ld -plugin /usr/libexec/gcc/x86_64-redhat-linux/16/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-redhat-linux/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccdRnkR3.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --no-add-needed --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_f4957 /usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crt1.o /usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crti.o /usr/lib/gcc/x86_64-redhat-linux/16/crtbegin.o -L/usr/lib/gcc/x86_64-redhat-linux/16 -L/usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/usr/lib/gcc/x86_64-redhat-linux/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_f4957.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-redhat-linux/16/crtend.o /usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crtn.o
         GNU ld version 2.46.1-1.fc44
-        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_473cc' '-foffload-options=-l_GCC_stdc++' '-foffload-options=-l_GCC_m' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-mtls-dialect=gnu2' '-dumpdir' 'cmTC_473cc.'
-        /usr/bin/c++  -v -Wl,-v CMakeFiles/cmTC_473cc.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_473cc
-        gmake[1]: Leaving directory '/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/CMakeScratch/TryCompile-Z6qJBv'
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_f4957' '-foffload-options=-l_GCC_stdc++' '-foffload-options=-l_GCC_m' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-mtls-dialect=gnu2' '-dumpdir' 'cmTC_f4957.'
+        /usr/bin/c++  -v -Wl,-v CMakeFiles/cmTC_f4957.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_f4957
+        gmake[1]: Leaving directory '/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/CMakeScratch/TryCompile-jOhPQy'
         
       exitCode: 0
   -
@@ -996,13 +1118,13 @@ events:
       Parsed CXX implicit link information:
         link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
         linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
-        ignore line: [Change Dir: '/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/CMakeScratch/TryCompile-Z6qJBv']
+        ignore line: [Change Dir: '/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/CMakeScratch/TryCompile-jOhPQy']
         ignore line: []
-        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_473cc/fast]
-        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_473cc.dir/build.make CMakeFiles/cmTC_473cc.dir/build]
-        ignore line: [gmake[1]: Entering directory '/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/CMakeScratch/TryCompile-Z6qJBv']
-        ignore line: [Building CXX object CMakeFiles/cmTC_473cc.dir/CMakeCXXCompilerABI.cpp.o]
-        ignore line: [/usr/bin/c++   -v -o CMakeFiles/cmTC_473cc.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_f4957/fast]
+        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_f4957.dir/build.make CMakeFiles/cmTC_f4957.dir/build]
+        ignore line: [gmake[1]: Entering directory '/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/CMakeScratch/TryCompile-jOhPQy']
+        ignore line: [Building CXX object CMakeFiles/cmTC_f4957.dir/CMakeCXXCompilerABI.cpp.o]
+        ignore line: [/usr/bin/c++   -v -o CMakeFiles/cmTC_f4957.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=/usr/bin/c++]
         ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
@@ -1012,8 +1134,8 @@ events:
         ignore line: [Thread model: posix]
         ignore line: [Supported LTO compression algorithms: zlib zstd]
         ignore line: [gcc version 16.2.1 20260819 (Red Hat 16.2.1-2) (GCC) ]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_473cc.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-mtls-dialect=gnu2' '-dumpdir' 'CMakeFiles/cmTC_473cc.dir/']
-        ignore line: [ /usr/libexec/gcc/x86_64-redhat-linux/16/cc1plus -quiet -v -D_GNU_SOURCE /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_473cc.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -mtls-dialect=gnu2 -version -o /tmp/ccyDwwxD.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_f4957.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-mtls-dialect=gnu2' '-dumpdir' 'CMakeFiles/cmTC_f4957.dir/']
+        ignore line: [ /usr/libexec/gcc/x86_64-redhat-linux/16/cc1plus -quiet -v -D_GNU_SOURCE /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_f4957.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -mtls-dialect=gnu2 -version -o /tmp/ccUT7jIl.s]
         ignore line: [GNU C++20 (GCC) version 16.2.1 20260819 (Red Hat 16.2.1-2) (x86_64-redhat-linux)]
         ignore line: [	compiled by GNU C version 16.2.1 20260819 (Red Hat 16.2.1-2)  GMP version 6.3.0  MPFR version 4.2.2  MPC version 1.4.1  isl version isl-0.24-GMP]
         ignore line: []
@@ -1030,14 +1152,14 @@ events:
         ignore line: [ /usr/include]
         ignore line: [End of search list.]
         ignore line: [Compiler executable checksum: 65ab9aa42e0ee60985a3e473fe6610c4]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_473cc.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-mtls-dialect=gnu2' '-dumpdir' 'CMakeFiles/cmTC_473cc.dir/']
-        ignore line: [ as -v --64 -o CMakeFiles/cmTC_473cc.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccyDwwxD.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_f4957.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-mtls-dialect=gnu2' '-dumpdir' 'CMakeFiles/cmTC_f4957.dir/']
+        ignore line: [ as -v --64 -o CMakeFiles/cmTC_f4957.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccUT7jIl.s]
         ignore line: [GNU assembler version 2.46.1 (x86_64-redhat-linux) using BFD version version 2.46.1-1.fc44]
         ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-redhat-linux/16/:/usr/libexec/gcc/x86_64-redhat-linux/16/:/usr/libexec/gcc/x86_64-redhat-linux/:/usr/lib/gcc/x86_64-redhat-linux/16/:/usr/lib/gcc/x86_64-redhat-linux/]
         ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-redhat-linux/16/:/usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/usr/lib/gcc/x86_64-redhat-linux/16/../../../:/lib/:/usr/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_473cc.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-mtls-dialect=gnu2' '-dumpdir' 'CMakeFiles/cmTC_473cc.dir/CMakeCXXCompilerABI.cpp.']
-        ignore line: [Linking CXX executable cmTC_473cc]
-        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_473cc.dir/link.txt --verbose=1]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_f4957.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-mtls-dialect=gnu2' '-dumpdir' 'CMakeFiles/cmTC_f4957.dir/CMakeCXXCompilerABI.cpp.']
+        ignore line: [Linking CXX executable cmTC_f4957]
+        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_f4957.dir/link.txt --verbose=1]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=/usr/bin/c++]
         ignore line: [COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-redhat-linux/16/lto-wrapper]
@@ -1050,13 +1172,13 @@ events:
         ignore line: [gcc version 16.2.1 20260819 (Red Hat 16.2.1-2) (GCC) ]
         ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-redhat-linux/16/:/usr/libexec/gcc/x86_64-redhat-linux/16/:/usr/libexec/gcc/x86_64-redhat-linux/:/usr/lib/gcc/x86_64-redhat-linux/16/:/usr/lib/gcc/x86_64-redhat-linux/]
         ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-redhat-linux/16/:/usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/usr/lib/gcc/x86_64-redhat-linux/16/../../../:/lib/:/usr/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_473cc' '-foffload-options=-l_GCC_stdc++' '-foffload-options=-l_GCC_m' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-mtls-dialect=gnu2' '-dumpdir' 'cmTC_473cc.']
-        link line: [ /usr/libexec/gcc/x86_64-redhat-linux/16/collect2 -plugin /usr/libexec/gcc/x86_64-redhat-linux/16/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-redhat-linux/16/lto-wrapper -plugin-opt=-fresolution=/tmp/cc1PHyI5.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --no-add-needed --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_473cc /usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crt1.o /usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crti.o /usr/lib/gcc/x86_64-redhat-linux/16/crtbegin.o -L/usr/lib/gcc/x86_64-redhat-linux/16 -L/usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/usr/lib/gcc/x86_64-redhat-linux/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_473cc.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-redhat-linux/16/crtend.o /usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crtn.o]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_f4957' '-foffload-options=-l_GCC_stdc++' '-foffload-options=-l_GCC_m' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-mtls-dialect=gnu2' '-dumpdir' 'cmTC_f4957.']
+        link line: [ /usr/libexec/gcc/x86_64-redhat-linux/16/collect2 -plugin /usr/libexec/gcc/x86_64-redhat-linux/16/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-redhat-linux/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccdRnkR3.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --no-add-needed --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_f4957 /usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crt1.o /usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crti.o /usr/lib/gcc/x86_64-redhat-linux/16/crtbegin.o -L/usr/lib/gcc/x86_64-redhat-linux/16 -L/usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/usr/lib/gcc/x86_64-redhat-linux/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_f4957.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-redhat-linux/16/crtend.o /usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crtn.o]
           arg [/usr/libexec/gcc/x86_64-redhat-linux/16/collect2] ==> ignore
           arg [-plugin] ==> ignore
           arg [/usr/libexec/gcc/x86_64-redhat-linux/16/liblto_plugin.so] ==> ignore
           arg [-plugin-opt=/usr/libexec/gcc/x86_64-redhat-linux/16/lto-wrapper] ==> ignore
-          arg [-plugin-opt=-fresolution=/tmp/cc1PHyI5.res] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/ccdRnkR3.res] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
           arg [-plugin-opt=-pass-through=-latomic_asneeded] ==> ignore
@@ -1072,7 +1194,7 @@ events:
           arg [-dynamic-linker] ==> ignore
           arg [/lib64/ld-linux-x86-64.so.2] ==> ignore
           arg [-o] ==> ignore
-          arg [cmTC_473cc] ==> ignore
+          arg [cmTC_f4957] ==> ignore
           arg [/usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crt1.o] ==> obj [/usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crt1.o]
           arg [/usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crti.o] ==> obj [/usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crti.o]
           arg [/usr/lib/gcc/x86_64-redhat-linux/16/crtbegin.o] ==> obj [/usr/lib/gcc/x86_64-redhat-linux/16/crtbegin.o]
@@ -1084,7 +1206,7 @@ events:
           arg [-L/lib] ==> dir [/lib]
           arg [-L/usr/lib] ==> dir [/usr/lib]
           arg [-v] ==> ignore
-          arg [CMakeFiles/cmTC_473cc.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
+          arg [CMakeFiles/cmTC_f4957.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
           arg [-lstdc++] ==> lib [stdc++]
           arg [-lm] ==> lib [m]
           arg [-lgcc_s] ==> lib [gcc_s]
@@ -1096,7 +1218,7 @@ events:
           arg [/usr/lib/gcc/x86_64-redhat-linux/16/crtend.o] ==> obj [/usr/lib/gcc/x86_64-redhat-linux/16/crtend.o]
           arg [/usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crtn.o] ==> obj [/usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crtn.o]
         ignore line: [collect2 version 16.2.1 20260819 (Red Hat 16.2.1-2)]
-        ignore line: [/usr/bin/ld -plugin /usr/libexec/gcc/x86_64-redhat-linux/16/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-redhat-linux/16/lto-wrapper -plugin-opt=-fresolution=/tmp/cc1PHyI5.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --no-add-needed --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_473cc /usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crt1.o /usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crti.o /usr/lib/gcc/x86_64-redhat-linux/16/crtbegin.o -L/usr/lib/gcc/x86_64-redhat-linux/16 -L/usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/usr/lib/gcc/x86_64-redhat-linux/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_473cc.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-redhat-linux/16/crtend.o /usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crtn.o]
+        ignore line: [/usr/bin/ld -plugin /usr/libexec/gcc/x86_64-redhat-linux/16/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-redhat-linux/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccdRnkR3.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --no-add-needed --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_f4957 /usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crt1.o /usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crti.o /usr/lib/gcc/x86_64-redhat-linux/16/crtbegin.o -L/usr/lib/gcc/x86_64-redhat-linux/16 -L/usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/usr/lib/gcc/x86_64-redhat-linux/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_f4957.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-redhat-linux/16/crtend.o /usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crtn.o]
         linker tool for 'CXX': /usr/bin/ld
         collapse obj [/usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crt1.o] ==> [/usr/lib64/crt1.o]
         collapse obj [/usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crti.o] ==> [/usr/lib64/crti.o]
@@ -1140,8 +1262,8 @@ events:
     checks:
       - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
     directories:
-      source: "/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/CMakeScratch/TryCompile-eIxutL"
-      binary: "/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/CMakeScratch/TryCompile-eIxutL"
+      source: "/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/CMakeScratch/TryCompile-kW5aK9"
+      binary: "/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/CMakeScratch/TryCompile-kW5aK9"
     cmakeVariables:
       CMAKE_CXX_FLAGS: ""
       CMAKE_CXX_FLAGS_DEBUG: "-g"
@@ -1152,17 +1274,17 @@ events:
       variable: "CMAKE_HAVE_LIBC_PTHREAD"
       cached: true
       stdout: |
-        Change Dir: '/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/CMakeScratch/TryCompile-eIxutL'
+        Change Dir: '/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/CMakeScratch/TryCompile-kW5aK9'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_80b8a/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_80b8a.dir/build.make CMakeFiles/cmTC_80b8a.dir/build
-        gmake[1]: Entering directory '/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/CMakeScratch/TryCompile-eIxutL'
-        Building CXX object CMakeFiles/cmTC_80b8a.dir/src.cxx.o
-        /usr/bin/c++ -DCMAKE_HAVE_LIBC_PTHREAD  -std=gnu++17 -o CMakeFiles/cmTC_80b8a.dir/src.cxx.o -c "/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/CMakeScratch/TryCompile-eIxutL/src.cxx"
-        Linking CXX executable cmTC_80b8a
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_80b8a.dir/link.txt --verbose=1
-        /usr/bin/c++ CMakeFiles/cmTC_80b8a.dir/src.cxx.o -o cmTC_80b8a
-        gmake[1]: Leaving directory '/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/CMakeScratch/TryCompile-eIxutL'
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_78853/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_78853.dir/build.make CMakeFiles/cmTC_78853.dir/build
+        gmake[1]: Entering directory '/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/CMakeScratch/TryCompile-kW5aK9'
+        Building CXX object CMakeFiles/cmTC_78853.dir/src.cxx.o
+        /usr/bin/c++ -DCMAKE_HAVE_LIBC_PTHREAD  -std=gnu++17 -o CMakeFiles/cmTC_78853.dir/src.cxx.o -c "/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/CMakeScratch/TryCompile-kW5aK9/src.cxx"
+        Linking CXX executable cmTC_78853
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_78853.dir/link.txt --verbose=1
+        /usr/bin/c++ CMakeFiles/cmTC_78853.dir/src.cxx.o -o cmTC_78853
+        gmake[1]: Leaving directory '/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/CMakeScratch/TryCompile-kW5aK9'
         
       exitCode: 0
   -
@@ -1248,6 +1370,70 @@ events:
         reason: "no_exist"
       -
         path: "/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/pkgRedirects/share/cps/qt6coretools.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/Qt6CoreToolsConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/qt6coretools-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/lib64/cps/Qt6CoreTools.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/lib64/cps/qt6coretools.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/lib/cps/Qt6CoreTools.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/lib/cps/qt6coretools.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/share/cps/Qt6CoreTools.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/share/cps/qt6coretools.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/Qt6CoreToolsConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/qt6coretools-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/lib64/cps/Qt6CoreTools.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/lib64/cps/qt6coretools.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/lib/cps/Qt6CoreTools.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/lib/cps/qt6coretools.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/share/cps/Qt6CoreTools.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/share/cps/qt6coretools.cps"
         mode: "cps"
         reason: "no_exist"
       -
@@ -1456,6 +1642,8 @@ events:
       version: "6.11.2"
     search_context:
       ENV{PATH}:
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/home/S4MMY/anaconda3/bin"
         - "/home/S4MMY/anaconda3/condabin"
         - "/home/S4MMY/.local/bin"
@@ -1463,6 +1651,8 @@ events:
         - "/usr/local/bin"
         - "/usr/bin"
         - "/bin"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
@@ -1562,6 +1752,70 @@ events:
         reason: "no_exist"
       -
         path: "/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/pkgRedirects/share/cps/qt6guitools.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/Qt6GuiToolsConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/qt6guitools-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/lib64/cps/Qt6GuiTools.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/lib64/cps/qt6guitools.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/lib/cps/Qt6GuiTools.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/lib/cps/qt6guitools.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/share/cps/Qt6GuiTools.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/share/cps/qt6guitools.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/Qt6GuiToolsConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/qt6guitools-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/lib64/cps/Qt6GuiTools.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/lib64/cps/qt6guitools.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/lib/cps/Qt6GuiTools.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/lib/cps/qt6guitools.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/share/cps/Qt6GuiTools.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/share/cps/qt6guitools.cps"
         mode: "cps"
         reason: "no_exist"
       -
@@ -1770,6 +2024,8 @@ events:
       version: "6.11.2"
     search_context:
       ENV{PATH}:
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/home/S4MMY/anaconda3/bin"
         - "/home/S4MMY/anaconda3/condabin"
         - "/home/S4MMY/.local/bin"
@@ -1777,6 +2033,8 @@ events:
         - "/usr/local/bin"
         - "/usr/bin"
         - "/bin"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
@@ -1873,6 +2131,70 @@ events:
         reason: "no_exist"
       -
         path: "/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/pkgRedirects/share/cps/qt6widgetstools.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/Qt6WidgetsToolsConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/qt6widgetstools-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/lib64/cps/Qt6WidgetsTools.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/lib64/cps/qt6widgetstools.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/lib/cps/Qt6WidgetsTools.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/lib/cps/qt6widgetstools.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/share/cps/Qt6WidgetsTools.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/share/cps/qt6widgetstools.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/Qt6WidgetsToolsConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/qt6widgetstools-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/lib64/cps/Qt6WidgetsTools.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/lib64/cps/qt6widgetstools.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/lib/cps/Qt6WidgetsTools.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/lib/cps/qt6widgetstools.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/share/cps/Qt6WidgetsTools.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/share/cps/qt6widgetstools.cps"
         mode: "cps"
         reason: "no_exist"
       -
@@ -2081,6 +2403,8 @@ events:
       version: "6.11.2"
     search_context:
       ENV{PATH}:
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/home/S4MMY/anaconda3/bin"
         - "/home/S4MMY/anaconda3/condabin"
         - "/home/S4MMY/.local/bin"
@@ -2088,6 +2412,8 @@ events:
         - "/usr/local/bin"
         - "/usr/bin"
         - "/bin"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
@@ -2125,8 +2451,8 @@ events:
     checks:
       - "Performing Test HAVE_STDATOMIC"
     directories:
-      source: "/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/CMakeScratch/TryCompile-FVrr4C"
-      binary: "/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/CMakeScratch/TryCompile-FVrr4C"
+      source: "/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/CMakeScratch/TryCompile-oRa1di"
+      binary: "/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/CMakeScratch/TryCompile-oRa1di"
     cmakeVariables:
       CMAKE_CXX_FLAGS: ""
       CMAKE_CXX_FLAGS_DEBUG: "-g"
@@ -2137,17 +2463,17 @@ events:
       variable: "HAVE_STDATOMIC"
       cached: true
       stdout: |
-        Change Dir: '/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/CMakeScratch/TryCompile-FVrr4C'
+        Change Dir: '/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/CMakeScratch/TryCompile-oRa1di'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_e6e01/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_e6e01.dir/build.make CMakeFiles/cmTC_e6e01.dir/build
-        gmake[1]: Entering directory '/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/CMakeScratch/TryCompile-FVrr4C'
-        Building CXX object CMakeFiles/cmTC_e6e01.dir/src.cxx.o
-        /usr/bin/c++ -DHAVE_STDATOMIC  -std=gnu++17 -o CMakeFiles/cmTC_e6e01.dir/src.cxx.o -c "/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/CMakeScratch/TryCompile-FVrr4C/src.cxx"
-        Linking CXX executable cmTC_e6e01
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_e6e01.dir/link.txt --verbose=1
-        /usr/bin/c++ CMakeFiles/cmTC_e6e01.dir/src.cxx.o -o cmTC_e6e01
-        gmake[1]: Leaving directory '/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/CMakeScratch/TryCompile-FVrr4C'
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_333c2/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_333c2.dir/build.make CMakeFiles/cmTC_333c2.dir/build
+        gmake[1]: Entering directory '/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/CMakeScratch/TryCompile-oRa1di'
+        Building CXX object CMakeFiles/cmTC_333c2.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_STDATOMIC  -std=gnu++17 -o CMakeFiles/cmTC_333c2.dir/src.cxx.o -c "/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/CMakeScratch/TryCompile-oRa1di/src.cxx"
+        Linking CXX executable cmTC_333c2
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_333c2.dir/link.txt --verbose=1
+        /usr/bin/c++ CMakeFiles/cmTC_333c2.dir/src.cxx.o -o cmTC_333c2
+        gmake[1]: Leaving directory '/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/CMakeScratch/TryCompile-oRa1di'
         
       exitCode: 0
   -
@@ -2256,6 +2582,8 @@ events:
       version: "6.11.2"
     search_context:
       ENV{PATH}:
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/home/S4MMY/anaconda3/bin"
         - "/home/S4MMY/anaconda3/condabin"
         - "/home/S4MMY/.local/bin"
@@ -2263,6 +2591,8 @@ events:
         - "/usr/local/bin"
         - "/usr/bin"
         - "/bin"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
@@ -2310,6 +2640,8 @@ events:
     names:
       - "GL/gl.h"
     candidate_directories:
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/"
       - "/home/S4MMY/anaconda3/bin/"
       - "/home/S4MMY/anaconda3/condabin/"
       - "/home/S4MMY/.local/bin/"
@@ -2334,6 +2666,8 @@ events:
       - "/usr/openwin/share/include/"
       - "/opt/graphics/OpenGL/include/"
     searched_directories:
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/GL/gl.h"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/GL/gl.h"
       - "/home/S4MMY/anaconda3/bin/GL/gl.h"
       - "/home/S4MMY/anaconda3/condabin/GL/gl.h"
       - "/home/S4MMY/.local/bin/GL/gl.h"
@@ -2347,6 +2681,8 @@ events:
     found: "/usr/include/"
     search_context:
       ENV{PATH}:
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/home/S4MMY/anaconda3/bin"
         - "/home/S4MMY/anaconda3/condabin"
         - "/home/S4MMY/.local/bin"
@@ -2354,6 +2690,8 @@ events:
         - "/usr/local/bin"
         - "/usr/bin"
         - "/bin"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
@@ -2403,6 +2741,8 @@ events:
     names:
       - "GL/glx.h"
     candidate_directories:
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/"
       - "/home/S4MMY/anaconda3/bin/"
       - "/home/S4MMY/anaconda3/condabin/"
       - "/home/S4MMY/.local/bin/"
@@ -2424,6 +2764,8 @@ events:
       - "/opt/"
       - "/usr/include/X11/"
     searched_directories:
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/GL/glx.h"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/GL/glx.h"
       - "/home/S4MMY/anaconda3/bin/GL/glx.h"
       - "/home/S4MMY/anaconda3/condabin/GL/glx.h"
       - "/home/S4MMY/.local/bin/GL/glx.h"
@@ -2437,6 +2779,8 @@ events:
     found: "/usr/include/"
     search_context:
       ENV{PATH}:
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/home/S4MMY/anaconda3/bin"
         - "/home/S4MMY/anaconda3/condabin"
         - "/home/S4MMY/.local/bin"
@@ -2444,6 +2788,8 @@ events:
         - "/usr/local/bin"
         - "/usr/bin"
         - "/bin"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
@@ -2493,6 +2839,8 @@ events:
     names:
       - "EGL/egl.h"
     candidate_directories:
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/"
       - "/home/S4MMY/anaconda3/bin/"
       - "/home/S4MMY/anaconda3/condabin/"
       - "/home/S4MMY/.local/bin/"
@@ -2514,6 +2862,8 @@ events:
       - "/opt/"
       - "/usr/include/X11/"
     searched_directories:
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/EGL/egl.h"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/EGL/egl.h"
       - "/home/S4MMY/anaconda3/bin/EGL/egl.h"
       - "/home/S4MMY/anaconda3/condabin/EGL/egl.h"
       - "/home/S4MMY/.local/bin/EGL/egl.h"
@@ -2527,6 +2877,8 @@ events:
     found: "/usr/include/"
     search_context:
       ENV{PATH}:
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/home/S4MMY/anaconda3/bin"
         - "/home/S4MMY/anaconda3/condabin"
         - "/home/S4MMY/.local/bin"
@@ -2534,6 +2886,8 @@ events:
         - "/usr/local/bin"
         - "/usr/bin"
         - "/bin"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
@@ -2583,6 +2937,8 @@ events:
     names:
       - "GLES2/gl2.h"
     candidate_directories:
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/"
       - "/home/S4MMY/anaconda3/bin/"
       - "/home/S4MMY/anaconda3/condabin/"
       - "/home/S4MMY/.local/bin/"
@@ -2604,6 +2960,8 @@ events:
       - "/opt/"
       - "/usr/include/X11/"
     searched_directories:
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/GLES2/gl2.h"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/GLES2/gl2.h"
       - "/home/S4MMY/anaconda3/bin/GLES2/gl2.h"
       - "/home/S4MMY/anaconda3/condabin/GLES2/gl2.h"
       - "/home/S4MMY/.local/bin/GLES2/gl2.h"
@@ -2617,6 +2975,8 @@ events:
     found: "/usr/include/"
     search_context:
       ENV{PATH}:
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/home/S4MMY/anaconda3/bin"
         - "/home/S4MMY/anaconda3/condabin"
         - "/home/S4MMY/.local/bin"
@@ -2624,6 +2984,8 @@ events:
         - "/usr/local/bin"
         - "/usr/bin"
         - "/bin"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
@@ -2673,6 +3035,8 @@ events:
     names:
       - "GLES3/gl3.h"
     candidate_directories:
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/"
       - "/home/S4MMY/anaconda3/bin/"
       - "/home/S4MMY/anaconda3/condabin/"
       - "/home/S4MMY/.local/bin/"
@@ -2694,6 +3058,8 @@ events:
       - "/opt/"
       - "/usr/include/X11/"
     searched_directories:
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/GLES3/gl3.h"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/GLES3/gl3.h"
       - "/home/S4MMY/anaconda3/bin/GLES3/gl3.h"
       - "/home/S4MMY/anaconda3/condabin/GLES3/gl3.h"
       - "/home/S4MMY/.local/bin/GLES3/gl3.h"
@@ -2707,6 +3073,8 @@ events:
     found: "/usr/include/"
     search_context:
       ENV{PATH}:
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/home/S4MMY/anaconda3/bin"
         - "/home/S4MMY/anaconda3/condabin"
         - "/home/S4MMY/.local/bin"
@@ -2714,6 +3082,8 @@ events:
         - "/usr/local/bin"
         - "/usr/bin"
         - "/bin"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
@@ -2763,6 +3133,8 @@ events:
     names:
       - "GL/xmesa.h"
     candidate_directories:
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/"
       - "/home/S4MMY/anaconda3/bin/"
       - "/home/S4MMY/anaconda3/condabin/"
       - "/home/S4MMY/.local/bin/"
@@ -2787,6 +3159,8 @@ events:
       - "/usr/openwin/share/include/"
       - "/opt/graphics/OpenGL/include/"
     searched_directories:
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/GL/xmesa.h"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/GL/xmesa.h"
       - "/home/S4MMY/anaconda3/bin/GL/xmesa.h"
       - "/home/S4MMY/anaconda3/condabin/GL/xmesa.h"
       - "/home/S4MMY/.local/bin/GL/xmesa.h"
@@ -2813,6 +3187,8 @@ events:
     found: false
     search_context:
       ENV{PATH}:
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/home/S4MMY/anaconda3/bin"
         - "/home/S4MMY/anaconda3/condabin"
         - "/home/S4MMY/.local/bin"
@@ -2820,6 +3196,8 @@ events:
         - "/usr/local/bin"
         - "/usr/bin"
         - "/bin"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
@@ -2869,6 +3247,8 @@ events:
     names:
       - "GL/glu.h"
     candidate_directories:
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/"
       - "/home/S4MMY/anaconda3/bin/"
       - "/home/S4MMY/anaconda3/condabin/"
       - "/home/S4MMY/.local/bin/"
@@ -2890,6 +3270,8 @@ events:
       - "/opt/"
       - "/usr/include/X11/"
     searched_directories:
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/GL/glu.h"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/GL/glu.h"
       - "/home/S4MMY/anaconda3/bin/GL/glu.h"
       - "/home/S4MMY/anaconda3/condabin/GL/glu.h"
       - "/home/S4MMY/.local/bin/GL/glu.h"
@@ -2913,6 +3295,8 @@ events:
     found: false
     search_context:
       ENV{PATH}:
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/home/S4MMY/anaconda3/bin"
         - "/home/S4MMY/anaconda3/condabin"
         - "/home/S4MMY/.local/bin"
@@ -2920,6 +3304,8 @@ events:
         - "/usr/local/bin"
         - "/usr/bin"
         - "/bin"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
@@ -2969,6 +3355,8 @@ events:
     names:
       - "OpenGL"
     candidate_directories:
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/"
       - "/home/S4MMY/anaconda3/bin/"
       - "/home/S4MMY/anaconda3/condabin/"
       - "/home/S4MMY/.local/bin/"
@@ -2987,6 +3375,8 @@ events:
       - "/opt/"
       - "/usr/lib64/X11/"
     searched_directories:
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/"
       - "/home/S4MMY/anaconda3/bin/"
       - "/home/S4MMY/anaconda3/condabin/"
       - "/home/S4MMY/.local/bin/"
@@ -3000,6 +3390,8 @@ events:
     found: "/usr/lib64/libOpenGL.so"
     search_context:
       ENV{PATH}:
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/home/S4MMY/anaconda3/bin"
         - "/home/S4MMY/anaconda3/condabin"
         - "/home/S4MMY/.local/bin"
@@ -3007,6 +3399,8 @@ events:
         - "/usr/local/bin"
         - "/usr/bin"
         - "/bin"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
@@ -3056,6 +3450,8 @@ events:
     names:
       - "GLX"
     candidate_directories:
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/"
       - "/home/S4MMY/anaconda3/bin/"
       - "/home/S4MMY/anaconda3/condabin/"
       - "/home/S4MMY/.local/bin/"
@@ -3074,6 +3470,8 @@ events:
       - "/opt/"
       - "/usr/lib64/X11/"
     searched_directories:
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/"
       - "/home/S4MMY/anaconda3/bin/"
       - "/home/S4MMY/anaconda3/condabin/"
       - "/home/S4MMY/.local/bin/"
@@ -3087,6 +3485,8 @@ events:
     found: "/usr/lib64/libGLX.so"
     search_context:
       ENV{PATH}:
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/home/S4MMY/anaconda3/bin"
         - "/home/S4MMY/anaconda3/condabin"
         - "/home/S4MMY/.local/bin"
@@ -3094,6 +3494,8 @@ events:
         - "/usr/local/bin"
         - "/usr/bin"
         - "/bin"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
@@ -3143,6 +3545,8 @@ events:
     names:
       - "EGL"
     candidate_directories:
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/"
       - "/home/S4MMY/anaconda3/bin/"
       - "/home/S4MMY/anaconda3/condabin/"
       - "/home/S4MMY/.local/bin/"
@@ -3161,6 +3565,8 @@ events:
       - "/opt/"
       - "/usr/lib64/X11/"
     searched_directories:
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/"
       - "/home/S4MMY/anaconda3/bin/"
       - "/home/S4MMY/anaconda3/condabin/"
       - "/home/S4MMY/.local/bin/"
@@ -3174,6 +3580,8 @@ events:
     found: "/usr/lib64/libEGL.so"
     search_context:
       ENV{PATH}:
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/home/S4MMY/anaconda3/bin"
         - "/home/S4MMY/anaconda3/condabin"
         - "/home/S4MMY/.local/bin"
@@ -3181,6 +3589,8 @@ events:
         - "/usr/local/bin"
         - "/usr/bin"
         - "/bin"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
@@ -3230,6 +3640,8 @@ events:
     names:
       - "GLESv2"
     candidate_directories:
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/"
       - "/home/S4MMY/anaconda3/bin/"
       - "/home/S4MMY/anaconda3/condabin/"
       - "/home/S4MMY/.local/bin/"
@@ -3248,6 +3660,8 @@ events:
       - "/opt/"
       - "/usr/lib64/X11/"
     searched_directories:
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/"
       - "/home/S4MMY/anaconda3/bin/"
       - "/home/S4MMY/anaconda3/condabin/"
       - "/home/S4MMY/.local/bin/"
@@ -3261,6 +3675,8 @@ events:
     found: "/usr/lib64/libGLESv2.so"
     search_context:
       ENV{PATH}:
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/home/S4MMY/anaconda3/bin"
         - "/home/S4MMY/anaconda3/condabin"
         - "/home/S4MMY/.local/bin"
@@ -3268,6 +3684,8 @@ events:
         - "/usr/local/bin"
         - "/usr/bin"
         - "/bin"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
@@ -3318,6 +3736,8 @@ events:
       - "GLESv3"
       - "GLESv2"
     candidate_directories:
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/"
       - "/home/S4MMY/anaconda3/bin/"
       - "/home/S4MMY/anaconda3/condabin/"
       - "/home/S4MMY/.local/bin/"
@@ -3336,6 +3756,8 @@ events:
       - "/opt/"
       - "/usr/lib64/X11/"
     searched_directories:
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/"
       - "/home/S4MMY/anaconda3/bin/"
       - "/home/S4MMY/anaconda3/condabin/"
       - "/home/S4MMY/.local/bin/"
@@ -3353,6 +3775,8 @@ events:
       - "/lib/"
       - "/opt/"
       - "/usr/lib64/X11/"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/"
       - "/home/S4MMY/anaconda3/bin/"
       - "/home/S4MMY/anaconda3/condabin/"
       - "/home/S4MMY/.local/bin/"
@@ -3366,6 +3790,8 @@ events:
     found: "/usr/lib64/libGLESv2.so"
     search_context:
       ENV{PATH}:
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/home/S4MMY/anaconda3/bin"
         - "/home/S4MMY/anaconda3/condabin"
         - "/home/S4MMY/.local/bin"
@@ -3373,6 +3799,8 @@ events:
         - "/usr/local/bin"
         - "/usr/bin"
         - "/bin"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
@@ -3423,6 +3851,8 @@ events:
       - "GLU"
       - "MesaGLU"
     candidate_directories:
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/"
       - "/home/S4MMY/anaconda3/bin/"
       - "/home/S4MMY/anaconda3/condabin/"
       - "/home/S4MMY/.local/bin/"
@@ -3441,6 +3871,8 @@ events:
       - "/opt/"
       - "/usr/lib64/X11/"
     searched_directories:
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/"
       - "/home/S4MMY/anaconda3/bin/"
       - "/home/S4MMY/anaconda3/condabin/"
       - "/home/S4MMY/.local/bin/"
@@ -3458,6 +3890,8 @@ events:
       - "/lib/"
       - "/opt/"
       - "/usr/lib64/X11/"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/"
       - "/home/S4MMY/anaconda3/bin/"
       - "/home/S4MMY/anaconda3/condabin/"
       - "/home/S4MMY/.local/bin/"
@@ -3478,6 +3912,8 @@ events:
     found: false
     search_context:
       ENV{PATH}:
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/home/S4MMY/anaconda3/bin"
         - "/home/S4MMY/anaconda3/condabin"
         - "/home/S4MMY/.local/bin"
@@ -3485,6 +3921,8 @@ events:
         - "/usr/local/bin"
         - "/usr/bin"
         - "/bin"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
@@ -3532,6 +3970,8 @@ events:
     names:
       - "vulkan/vulkan.h"
     candidate_directories:
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/"
       - "/home/S4MMY/anaconda3/bin/"
       - "/home/S4MMY/anaconda3/condabin/"
       - "/home/S4MMY/.local/bin/"
@@ -3553,6 +3993,8 @@ events:
       - "/opt/"
       - "/usr/include/X11/"
     searched_directories:
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/vulkan/vulkan.h"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/vulkan/vulkan.h"
       - "/home/S4MMY/anaconda3/bin/vulkan/vulkan.h"
       - "/home/S4MMY/anaconda3/condabin/vulkan/vulkan.h"
       - "/home/S4MMY/.local/bin/vulkan/vulkan.h"
@@ -3566,6 +4008,8 @@ events:
     found: "/usr/include/"
     search_context:
       ENV{PATH}:
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/home/S4MMY/anaconda3/bin"
         - "/home/S4MMY/anaconda3/condabin"
         - "/home/S4MMY/.local/bin"
@@ -3573,6 +4017,8 @@ events:
         - "/usr/local/bin"
         - "/usr/bin"
         - "/bin"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
@@ -3620,6 +4066,8 @@ events:
     names:
       - "vulkan"
     candidate_directories:
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/"
       - "/home/S4MMY/anaconda3/bin/"
       - "/home/S4MMY/anaconda3/condabin/"
       - "/home/S4MMY/.local/bin/"
@@ -3638,6 +4086,8 @@ events:
       - "/opt/"
       - "/usr/lib64/X11/"
     searched_directories:
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/"
       - "/home/S4MMY/anaconda3/bin/"
       - "/home/S4MMY/anaconda3/condabin/"
       - "/home/S4MMY/.local/bin/"
@@ -3651,6 +4101,8 @@ events:
     found: "/usr/lib64/libvulkan.so"
     search_context:
       ENV{PATH}:
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/home/S4MMY/anaconda3/bin"
         - "/home/S4MMY/anaconda3/condabin"
         - "/home/S4MMY/.local/bin"
@@ -3658,6 +4110,8 @@ events:
         - "/usr/local/bin"
         - "/usr/bin"
         - "/bin"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
@@ -3705,6 +4159,8 @@ events:
     names:
       - "glslc"
     candidate_directories:
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/"
       - "/home/S4MMY/anaconda3/bin/"
       - "/home/S4MMY/anaconda3/condabin/"
       - "/home/S4MMY/.local/bin/"
@@ -3731,6 +4187,8 @@ events:
       - "/opt/sbin/"
       - "/opt/"
     searched_directories:
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/glslc"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/glslc"
       - "/home/S4MMY/anaconda3/bin/glslc"
       - "/home/S4MMY/anaconda3/condabin/glslc"
       - "/home/S4MMY/.local/bin/glslc"
@@ -3759,6 +4217,8 @@ events:
     found: false
     search_context:
       ENV{PATH}:
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/home/S4MMY/anaconda3/bin"
         - "/home/S4MMY/anaconda3/condabin"
         - "/home/S4MMY/.local/bin"
@@ -3766,6 +4226,8 @@ events:
         - "/usr/local/bin"
         - "/usr/bin"
         - "/bin"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
@@ -3811,6 +4273,8 @@ events:
     names:
       - "glslangValidator"
     candidate_directories:
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/"
       - "/home/S4MMY/anaconda3/bin/"
       - "/home/S4MMY/anaconda3/condabin/"
       - "/home/S4MMY/.local/bin/"
@@ -3837,6 +4301,8 @@ events:
       - "/opt/sbin/"
       - "/opt/"
     searched_directories:
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/glslangValidator"
+      - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/glslangValidator"
       - "/home/S4MMY/anaconda3/bin/glslangValidator"
       - "/home/S4MMY/anaconda3/condabin/glslangValidator"
       - "/home/S4MMY/.local/bin/glslangValidator"
@@ -3865,6 +4331,8 @@ events:
     found: false
     search_context:
       ENV{PATH}:
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/home/S4MMY/anaconda3/bin"
         - "/home/S4MMY/anaconda3/condabin"
         - "/home/S4MMY/.local/bin"
@@ -3872,6 +4340,8 @@ events:
         - "/usr/local/bin"
         - "/usr/bin"
         - "/bin"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
@@ -3978,6 +4448,70 @@ events:
         reason: "no_exist"
       -
         path: "/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/pkgRedirects/share/cps/qt6dbustools.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/Qt6DBusToolsConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/qt6dbustools-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/lib64/cps/Qt6DBusTools.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/lib64/cps/qt6dbustools.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/lib/cps/Qt6DBusTools.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/lib/cps/qt6dbustools.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/share/cps/Qt6DBusTools.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/share/cps/qt6dbustools.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/Qt6DBusToolsConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/qt6dbustools-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/lib64/cps/Qt6DBusTools.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/lib64/cps/qt6dbustools.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/lib/cps/Qt6DBusTools.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/lib/cps/qt6dbustools.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/share/cps/Qt6DBusTools.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/share/cps/qt6dbustools.cps"
         mode: "cps"
         reason: "no_exist"
       -
@@ -4186,6 +4720,8 @@ events:
       version: "6.11.2"
     search_context:
       ENV{PATH}:
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/home/S4MMY/anaconda3/bin"
         - "/home/S4MMY/anaconda3/condabin"
         - "/home/S4MMY/.local/bin"
@@ -4193,6 +4729,8 @@ events:
         - "/usr/local/bin"
         - "/usr/bin"
         - "/bin"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
@@ -4320,6 +4858,8 @@ events:
       version: "6.11.2"
     search_context:
       ENV{PATH}:
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/home/S4MMY/anaconda3/bin"
         - "/home/S4MMY/anaconda3/condabin"
         - "/home/S4MMY/.local/bin"
@@ -4327,6 +4867,8 @@ events:
         - "/usr/local/bin"
         - "/usr/bin"
         - "/bin"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
@@ -4449,6 +4991,8 @@ events:
       version: "6.11.2"
     search_context:
       ENV{PATH}:
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/home/S4MMY/anaconda3/bin"
         - "/home/S4MMY/anaconda3/condabin"
         - "/home/S4MMY/.local/bin"
@@ -4456,6 +5000,8 @@ events:
         - "/usr/local/bin"
         - "/usr/bin"
         - "/bin"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
@@ -4570,6 +5116,8 @@ events:
       version: "6.11.2"
     search_context:
       ENV{PATH}:
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/home/S4MMY/anaconda3/bin"
         - "/home/S4MMY/anaconda3/condabin"
         - "/home/S4MMY/.local/bin"
@@ -4577,6 +5125,540 @@ events:
         - "/usr/local/bin"
         - "/usr/bin"
         - "/bin"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+  -
+    kind: "find_package-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindDependencyMacro.cmake:93 (find_package)"
+      - "/usr/share/cmake/Modules/CMakeFindDependencyMacro.cmake:125 (__find_dependency_common)"
+      - "/usr/lib64/cmake/Qt6/QtPublicDependencyHelpers.cmake:142 (find_dependency)"
+      - "/usr/lib64/cmake/Qt6Multimedia/Qt6MultimediaDependencies.cmake:51 (_qt_internal_find_qt_dependencies)"
+      - "/usr/lib64/cmake/Qt6Multimedia/Qt6MultimediaConfig.cmake:50 (include)"
+      - "/usr/lib64/cmake/Qt6/Qt6Config.cmake:267 (find_package)"
+      - "CMakeLists.txt:14 (find_package)"
+    name: "Qt6Concurrent"
+    configs:
+      -
+        filename: "Qt6Concurrent.cps"
+        kind: "cps"
+      -
+        filename: "qt6concurrent.cps"
+        kind: "cps"
+      -
+        filename: "Qt6ConcurrentConfig.cmake"
+        kind: "cmake"
+      -
+        filename: "qt6concurrent-config.cmake"
+        kind: "cmake"
+    version_request:
+      version: "6.11.2"
+      version_complete: "6.11.2"
+      exact: false
+    settings:
+      required: "optional"
+      quiet: false
+      global: false
+      policy_scope: true
+      bypass_provider: false
+      names:
+        - "Qt6Concurrent"
+      search_paths:
+        - "/usr/lib64/cmake/Qt6Multimedia/.."
+        - "/usr/lib64/cmake"
+      path_suffixes:
+        - ""
+      paths:
+        CMAKE_FIND_USE_CMAKE_PATH: false
+        CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+        CMAKE_FIND_USE_INSTALL_PREFIX: true
+        CMAKE_FIND_USE_PACKAGE_ROOT_PATH: true
+        CMAKE_FIND_USE_CMAKE_PACKAGE_REGISTRY: true
+        CMAKE_FIND_USE_SYSTEM_PACKAGE_REGISTRY: true
+        CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
+    candidates:
+      -
+        path: "/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/pkgRedirects/Qt6ConcurrentConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/pkgRedirects/qt6concurrent-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/pkgRedirects/lib64/cps/Qt6Concurrent.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/pkgRedirects/lib64/cps/qt6concurrent.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/pkgRedirects/lib/cps/Qt6Concurrent.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/pkgRedirects/lib/cps/qt6concurrent.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/pkgRedirects/share/cps/Qt6Concurrent.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/pkgRedirects/share/cps/qt6concurrent.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/usr/lib64/cmake/Qt6ConcurrentConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/lib64/cmake/qt6concurrent-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+    found:
+      path: "/usr/lib64/cmake/Qt6Concurrent/Qt6ConcurrentConfig.cmake"
+      mode: "config"
+      version: "6.11.2"
+    search_context:
+      ENV{PATH}:
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/S4MMY/anaconda3/bin"
+        - "/home/S4MMY/anaconda3/condabin"
+        - "/home/S4MMY/.local/bin"
+        - "/home/S4MMY/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+  -
+    kind: "find_package-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindDependencyMacro.cmake:93 (find_package)"
+      - "/usr/share/cmake/Modules/CMakeFindDependencyMacro.cmake:125 (__find_dependency_common)"
+      - "/usr/lib64/cmake/Qt6/QtPublicDependencyHelpers.cmake:142 (find_dependency)"
+      - "/usr/lib64/cmake/Qt6Multimedia/Qt6MultimediaDependencies.cmake:51 (_qt_internal_find_qt_dependencies)"
+      - "/usr/lib64/cmake/Qt6Multimedia/Qt6MultimediaConfig.cmake:50 (include)"
+      - "/usr/lib64/cmake/Qt6/Qt6Config.cmake:267 (find_package)"
+      - "CMakeLists.txt:14 (find_package)"
+    name: "Qt6Network"
+    configs:
+      -
+        filename: "Qt6Network.cps"
+        kind: "cps"
+      -
+        filename: "qt6network.cps"
+        kind: "cps"
+      -
+        filename: "Qt6NetworkConfig.cmake"
+        kind: "cmake"
+      -
+        filename: "qt6network-config.cmake"
+        kind: "cmake"
+    version_request:
+      version: "6.11.2"
+      version_complete: "6.11.2"
+      exact: false
+    settings:
+      required: "optional"
+      quiet: false
+      global: false
+      policy_scope: true
+      bypass_provider: false
+      names:
+        - "Qt6Network"
+      search_paths:
+        - "/usr/lib64/cmake/Qt6Multimedia/.."
+        - "/usr/lib64/cmake"
+      path_suffixes:
+        - ""
+      paths:
+        CMAKE_FIND_USE_CMAKE_PATH: false
+        CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+        CMAKE_FIND_USE_INSTALL_PREFIX: true
+        CMAKE_FIND_USE_PACKAGE_ROOT_PATH: true
+        CMAKE_FIND_USE_CMAKE_PACKAGE_REGISTRY: true
+        CMAKE_FIND_USE_SYSTEM_PACKAGE_REGISTRY: true
+        CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
+    candidates:
+      -
+        path: "/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/pkgRedirects/Qt6NetworkConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/pkgRedirects/qt6network-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/pkgRedirects/lib64/cps/Qt6Network.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/pkgRedirects/lib64/cps/qt6network.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/pkgRedirects/lib/cps/Qt6Network.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/pkgRedirects/lib/cps/qt6network.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/pkgRedirects/share/cps/Qt6Network.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/pkgRedirects/share/cps/qt6network.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/usr/lib64/cmake/Qt6NetworkConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/lib64/cmake/qt6network-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+    found:
+      path: "/usr/lib64/cmake/Qt6Network/Qt6NetworkConfig.cmake"
+      mode: "config"
+      version: "6.11.2"
+    search_context:
+      ENV{PATH}:
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/S4MMY/anaconda3/bin"
+        - "/home/S4MMY/anaconda3/condabin"
+        - "/home/S4MMY/.local/bin"
+        - "/home/S4MMY/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+  -
+    kind: "find_package-v1"
+    backtrace:
+      - "/usr/lib64/cmake/Qt6/Qt6Config.cmake:267 (find_package)"
+      - "CMakeLists.txt:14 (find_package)"
+    name: "Qt6Multimedia"
+    configs:
+      -
+        filename: "Qt6Multimedia.cps"
+        kind: "cps"
+      -
+        filename: "qt6multimedia.cps"
+        kind: "cps"
+      -
+        filename: "Qt6MultimediaConfig.cmake"
+        kind: "cmake"
+      -
+        filename: "qt6multimedia-config.cmake"
+        kind: "cmake"
+    version_request:
+      exact: false
+    settings:
+      required: "optional"
+      quiet: false
+      global: false
+      policy_scope: true
+      bypass_provider: false
+      names:
+        - "Qt6Multimedia"
+      search_paths:
+        - "/usr/lib64/cmake"
+      path_suffixes:
+        - ""
+      paths:
+        CMAKE_FIND_USE_CMAKE_PATH: false
+        CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+        CMAKE_FIND_USE_INSTALL_PREFIX: true
+        CMAKE_FIND_USE_PACKAGE_ROOT_PATH: true
+        CMAKE_FIND_USE_CMAKE_PACKAGE_REGISTRY: true
+        CMAKE_FIND_USE_SYSTEM_PACKAGE_REGISTRY: true
+        CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
+    candidates:
+      -
+        path: "/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/pkgRedirects/Qt6MultimediaConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/pkgRedirects/qt6multimedia-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/pkgRedirects/lib64/cps/Qt6Multimedia.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/pkgRedirects/lib64/cps/qt6multimedia.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/pkgRedirects/lib/cps/Qt6Multimedia.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/pkgRedirects/lib/cps/qt6multimedia.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/pkgRedirects/share/cps/Qt6Multimedia.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/pkgRedirects/share/cps/qt6multimedia.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/usr/lib64/cmake/Qt6MultimediaConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/lib64/cmake/qt6multimedia-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/lib64/cmake/Qt6MultimediaWidgetsPrivate/Qt6MultimediaConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/lib64/cmake/Qt6MultimediaWidgetsPrivate/qt6multimedia-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/lib64/cmake/Qt6MultimediaWidgets/Qt6MultimediaConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/lib64/cmake/Qt6MultimediaWidgets/qt6multimedia-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/lib64/cmake/Qt6MultimediaTestLibPrivate/Qt6MultimediaConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/lib64/cmake/Qt6MultimediaTestLibPrivate/qt6multimedia-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/lib64/cmake/Qt6MultimediaQuickPrivate/Qt6MultimediaConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/lib64/cmake/Qt6MultimediaQuickPrivate/qt6multimedia-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/lib64/cmake/Qt6MultimediaPrivate/Qt6MultimediaConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/lib64/cmake/Qt6MultimediaPrivate/qt6multimedia-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+    found:
+      path: "/usr/lib64/cmake/Qt6Multimedia/Qt6MultimediaConfig.cmake"
+      mode: "config"
+      version: "6.11.2"
+    search_context:
+      ENV{PATH}:
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/S4MMY/anaconda3/bin"
+        - "/home/S4MMY/anaconda3/condabin"
+        - "/home/S4MMY/.local/bin"
+        - "/home/S4MMY/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+  -
+    kind: "find_package-v1"
+    backtrace:
+      - "/usr/lib64/cmake/Qt6/Qt6Config.cmake:267 (find_package)"
+      - "CMakeLists.txt:14 (find_package)"
+    name: "Qt6MultimediaWidgets"
+    configs:
+      -
+        filename: "Qt6MultimediaWidgets.cps"
+        kind: "cps"
+      -
+        filename: "qt6multimediawidgets.cps"
+        kind: "cps"
+      -
+        filename: "Qt6MultimediaWidgetsConfig.cmake"
+        kind: "cmake"
+      -
+        filename: "qt6multimediawidgets-config.cmake"
+        kind: "cmake"
+    version_request:
+      exact: false
+    settings:
+      required: "optional"
+      quiet: false
+      global: false
+      policy_scope: true
+      bypass_provider: false
+      names:
+        - "Qt6MultimediaWidgets"
+      search_paths:
+        - "/usr/lib64/cmake"
+      path_suffixes:
+        - ""
+      paths:
+        CMAKE_FIND_USE_CMAKE_PATH: false
+        CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+        CMAKE_FIND_USE_INSTALL_PREFIX: true
+        CMAKE_FIND_USE_PACKAGE_ROOT_PATH: true
+        CMAKE_FIND_USE_CMAKE_PACKAGE_REGISTRY: true
+        CMAKE_FIND_USE_SYSTEM_PACKAGE_REGISTRY: true
+        CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
+    candidates:
+      -
+        path: "/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/pkgRedirects/Qt6MultimediaWidgetsConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/pkgRedirects/qt6multimediawidgets-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/pkgRedirects/lib64/cps/Qt6MultimediaWidgets.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/pkgRedirects/lib64/cps/qt6multimediawidgets.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/pkgRedirects/lib/cps/Qt6MultimediaWidgets.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/pkgRedirects/lib/cps/qt6multimediawidgets.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/pkgRedirects/share/cps/Qt6MultimediaWidgets.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/pkgRedirects/share/cps/qt6multimediawidgets.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/usr/lib64/cmake/Qt6MultimediaWidgetsConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/lib64/cmake/qt6multimediawidgets-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/lib64/cmake/Qt6MultimediaWidgetsPrivate/Qt6MultimediaWidgetsConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/lib64/cmake/Qt6MultimediaWidgetsPrivate/qt6multimediawidgets-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+    found:
+      path: "/usr/lib64/cmake/Qt6MultimediaWidgets/Qt6MultimediaWidgetsConfig.cmake"
+      mode: "config"
+      version: "6.11.2"
+    search_context:
+      ENV{PATH}:
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/S4MMY/anaconda3/bin"
+        - "/home/S4MMY/anaconda3/condabin"
+        - "/home/S4MMY/.local/bin"
+        - "/home/S4MMY/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
@@ -4601,6 +5683,14 @@ events:
     components:
       -
         name: "Widgets"
+        required: true
+        found: false
+      -
+        name: "Multimedia"
+        required: true
+        found: false
+      -
+        name: "MultimediaWidgets"
         required: true
         found: false
     configs:
@@ -4669,6 +5759,70 @@ events:
         reason: "no_exist"
       -
         path: "/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/pkgRedirects/share/cps/qt6.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/Qt6Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/qt6-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/lib64/cps/Qt6.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/lib64/cps/qt6.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/lib/cps/Qt6.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/lib/cps/qt6.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/share/cps/Qt6.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/share/cps/qt6.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/Qt6Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/qt6-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/lib64/cps/Qt6.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/lib64/cps/qt6.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/lib/cps/Qt6.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/lib/cps/qt6.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/share/cps/Qt6.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/share/cps/qt6.cps"
         mode: "cps"
         reason: "no_exist"
       -
@@ -6280,6 +7434,22 @@ events:
         mode: "config"
         reason: "no_exist"
       -
+        path: "/usr/lib64/cmake/Qt6SpatialAudioPrivate/Qt6Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/lib64/cmake/Qt6SpatialAudioPrivate/qt6-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/lib64/cmake/Qt6SpatialAudio/Qt6Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/lib64/cmake/Qt6SpatialAudio/qt6-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
         path: "/usr/lib64/cmake/Qt6QuickWidgetsPrivate/Qt6Config.cmake"
         mode: "config"
         reason: "no_exist"
@@ -6696,6 +7866,14 @@ events:
         mode: "config"
         reason: "no_exist"
       -
+        path: "/usr/lib64/cmake/Qt6Quick3DSpatialAudioPrivate/Qt6Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/lib64/cmake/Qt6Quick3DSpatialAudioPrivate/qt6-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
         path: "/usr/lib64/cmake/Qt6Quick/Qt6Config.cmake"
         mode: "config"
         reason: "no_exist"
@@ -6936,6 +8114,54 @@ events:
         mode: "config"
         reason: "no_exist"
       -
+        path: "/usr/lib64/cmake/Qt6MultimediaWidgetsPrivate/Qt6Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/lib64/cmake/Qt6MultimediaWidgetsPrivate/qt6-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/lib64/cmake/Qt6MultimediaWidgets/Qt6Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/lib64/cmake/Qt6MultimediaWidgets/qt6-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/lib64/cmake/Qt6MultimediaTestLibPrivate/Qt6Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/lib64/cmake/Qt6MultimediaTestLibPrivate/qt6-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/lib64/cmake/Qt6MultimediaQuickPrivate/Qt6Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/lib64/cmake/Qt6MultimediaQuickPrivate/qt6-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/lib64/cmake/Qt6MultimediaPrivate/Qt6Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/lib64/cmake/Qt6MultimediaPrivate/qt6-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/lib64/cmake/Qt6Multimedia/Qt6Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/lib64/cmake/Qt6Multimedia/qt6-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
         path: "/usr/lib64/cmake/Qt6LinguistTools/Qt6Config.cmake"
         mode: "config"
         reason: "no_exist"
@@ -7152,6 +8378,22 @@ events:
         mode: "config"
         reason: "no_exist"
       -
+        path: "/usr/lib64/cmake/Qt6GstreamerMediaPluginImplPrivate/Qt6Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/lib64/cmake/Qt6GstreamerMediaPluginImplPrivate/qt6-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/lib64/cmake/Qt6FFmpegMediaPluginImplPrivate/Qt6Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/lib64/cmake/Qt6FFmpegMediaPluginImplPrivate/qt6-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
         path: "/usr/lib64/cmake/Qt6DesignerPrivate/Qt6Config.cmake"
         mode: "config"
         reason: "no_exist"
@@ -7216,6 +8458,14 @@ events:
         mode: "config"
         reason: "no_exist"
       -
+        path: "/usr/lib64/cmake/Qt6BundledResonanceAudio/Qt6Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/lib64/cmake/Qt6BundledResonanceAudio/qt6-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
         path: "/usr/lib64/cmake/Qt6BuildInternals/Qt6Config.cmake"
         mode: "config"
         reason: "no_exist"
@@ -7229,6 +8479,8 @@ events:
       version: "6.11.2"
     search_context:
       ENV{PATH}:
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/S4MMY/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/home/S4MMY/anaconda3/bin"
         - "/home/S4MMY/anaconda3/condabin"
         - "/home/S4MMY/.local/bin"
@@ -7236,6 +8488,8 @@ events:
         - "/usr/local/bin"
         - "/usr/bin"
         - "/bin"
+        - "/home/S4MMY/.spicetify"
+        - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"
         - "/home/S4MMY/.spicetify"

@@ -11,15 +11,19 @@ set(CMAKE_AUTORCC ON)
 
 set(CMAKE_AUTOUIC_SEARCH_PATHS ${CMAKE_CURRENT_SOURCE_DIR}/src/ui)
 
-find_package(Qt6 REQUIRED COMPONENTS Widgets)
+find_package(Qt6 REQUIRED COMPONENTS Widgets Multimedia MultimediaWidgets)
 
 qt_add_executable(vyuplusplus
     main.cpp
     MainWindow.cpp
     MainWindow.h
     src/ui/mainwindow.ui
+    src/video/VideoPlayer.cpp
+    src/video/VideoPlayer.h
 )
 
 target_link_libraries(vyuplusplus PRIVATE
     Qt6::Widgets
+    Qt6::Multimedia
+    Qt6::MultimediaWidgets
 )

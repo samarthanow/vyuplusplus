@@ -2,6 +2,10 @@
 #define MAINWINDOW_H
 
 #include <QMainWindow>
+#include <QMediaPlayer>
+#include <QAudioOutput>
+
+#include "src/video/VideoPlayer.h"
 
 QT_BEGIN_NAMESPACE
 namespace Ui {
@@ -14,11 +18,21 @@ class MainWindow : public QMainWindow
     Q_OBJECT
 
 public:
-    MainWindow(QWidget *parent = nullptr);
+    explicit MainWindow(QWidget *parent = nullptr);
     ~MainWindow();
+
+private slots:
+    void openVideo();
+    void togglePlayPause();
+    void stopVideo();
+    void seekVideo(int position);
+    void updatePosition(qint64 position);
+    void updateDuration(qint64 duration);
 
 private:
     Ui::MainWindow *ui;
+
+    VideoPlayer *videoPlayer;
 };
 
-#endif // MAINWINDOW_H
+#endif

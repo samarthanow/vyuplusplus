@@ -10,6 +10,8 @@
  /home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/vyuplusplus_autogen/moc_predefs.h
  /home/S4MMY/Project/C++ Mini Project/vyuplusplus/main.cpp
  /home/S4MMY/Project/C++ Mini Project/vyuplusplus/src/ui/mainwindow.ui
+ /home/S4MMY/Project/C++ Mini Project/vyuplusplus/src/video/VideoPlayer.cpp
+ /home/S4MMY/Project/C++ Mini Project/vyuplusplus/src/video/VideoPlayer.h
  /usr/bin/cmake
  /usr/include/alloca.h
  /usr/include/asm-generic/bitsperlong.h
@@ -281,6 +283,8 @@
  /usr/include/linux/types.h
  /usr/include/locale.h
  /usr/include/pthread.h
+ /usr/include/qt6/QtCore/QObject
+ /usr/include/qt6/QtCore/QString
  /usr/include/qt6/QtCore/q17memory.h
  /usr/include/qt6/QtCore/q20bit.h
  /usr/include/qt6/QtCore/q20functional.h
@@ -404,6 +408,7 @@
  /usr/include/qt6/QtCore/qtversionchecks.h
  /usr/include/qt6/QtCore/qtypeinfo.h
  /usr/include/qt6/QtCore/qtypes.h
+ /usr/include/qt6/QtCore/qurl.h
  /usr/include/qt6/QtCore/qutf8stringview.h
  /usr/include/qt6/QtCore/qvariant.h
  /usr/include/qt6/QtCore/qvarlengtharray.h
@@ -435,6 +440,19 @@
  /usr/include/qt6/QtGui/qtguiglobal.h
  /usr/include/qt6/QtGui/qtransform.h
  /usr/include/qt6/QtGui/qwindowdefs.h
+ /usr/include/qt6/QtMultimedia/QAudioOutput
+ /usr/include/qt6/QtMultimedia/QMediaPlayer
+ /usr/include/qt6/QtMultimedia/qaudio.h
+ /usr/include/qt6/QtMultimedia/qaudiooutput.h
+ /usr/include/qt6/QtMultimedia/qmediaplayer.h
+ /usr/include/qt6/QtMultimedia/qtaudio.h
+ /usr/include/qt6/QtMultimedia/qtmultimedia-config.h
+ /usr/include/qt6/QtMultimedia/qtmultimediaexports.h
+ /usr/include/qt6/QtMultimedia/qtmultimediaglobal.h
+ /usr/include/qt6/QtMultimediaWidgets/QVideoWidget
+ /usr/include/qt6/QtMultimediaWidgets/qtmultimediawidgetsexports.h
+ /usr/include/qt6/QtMultimediaWidgets/qtmultimediawidgetsglobal.h
+ /usr/include/qt6/QtMultimediaWidgets/qvideowidget.h
  /usr/include/qt6/QtWidgets/QMainWindow
  /usr/include/qt6/QtWidgets/qmainwindow.h
  /usr/include/qt6/QtWidgets/qsizepolicy.h
@@ -511,6 +529,15 @@
  /usr/lib64/cmake/Qt6/QtPublicToolHelpers.cmake
  /usr/lib64/cmake/Qt6/QtPublicWalkLibsHelpers.cmake
  /usr/lib64/cmake/Qt6/QtPublicWindowsHelpers.cmake
+ /usr/lib64/cmake/Qt6Concurrent/Qt6ConcurrentAdditionalTargetInfo.cmake
+ /usr/lib64/cmake/Qt6Concurrent/Qt6ConcurrentConfig.cmake
+ /usr/lib64/cmake/Qt6Concurrent/Qt6ConcurrentConfigVersion.cmake
+ /usr/lib64/cmake/Qt6Concurrent/Qt6ConcurrentConfigVersionImpl.cmake
+ /usr/lib64/cmake/Qt6Concurrent/Qt6ConcurrentDependencies.cmake
+ /usr/lib64/cmake/Qt6Concurrent/Qt6ConcurrentTargets-relwithdebinfo.cmake
+ /usr/lib64/cmake/Qt6Concurrent/Qt6ConcurrentTargets.cmake
+ /usr/lib64/cmake/Qt6Concurrent/Qt6ConcurrentTargetsPrecheck.cmake
+ /usr/lib64/cmake/Qt6Concurrent/Qt6ConcurrentVersionlessAliasTargets.cmake
  /usr/lib64/cmake/Qt6Core/Qt6CoreAdditionalTargetInfo.cmake
  /usr/lib64/cmake/Qt6Core/Qt6CoreConfig.cmake
  /usr/lib64/cmake/Qt6Core/Qt6CoreConfigExtras.cmake
@@ -794,6 +821,71 @@
  /usr/lib64/cmake/Qt6GuiTools/Qt6GuiToolsTargets.cmake
  /usr/lib64/cmake/Qt6GuiTools/Qt6GuiToolsTargetsPrecheck.cmake
  /usr/lib64/cmake/Qt6GuiTools/Qt6GuiToolsVersionlessTargets.cmake
+ /usr/lib64/cmake/Qt6Multimedia/Qt6MultimediaAdditionalTargetInfo.cmake
+ /usr/lib64/cmake/Qt6Multimedia/Qt6MultimediaConfig.cmake
+ /usr/lib64/cmake/Qt6Multimedia/Qt6MultimediaConfigVersion.cmake
+ /usr/lib64/cmake/Qt6Multimedia/Qt6MultimediaConfigVersionImpl.cmake
+ /usr/lib64/cmake/Qt6Multimedia/Qt6MultimediaDependencies.cmake
+ /usr/lib64/cmake/Qt6Multimedia/Qt6MultimediaMacros.cmake
+ /usr/lib64/cmake/Qt6Multimedia/Qt6MultimediaPlugins.cmake
+ /usr/lib64/cmake/Qt6Multimedia/Qt6MultimediaTargets-relwithdebinfo.cmake
+ /usr/lib64/cmake/Qt6Multimedia/Qt6MultimediaTargets.cmake
+ /usr/lib64/cmake/Qt6Multimedia/Qt6MultimediaTargetsPrecheck.cmake
+ /usr/lib64/cmake/Qt6Multimedia/Qt6MultimediaVersionlessAliasTargets.cmake
+ /usr/lib64/cmake/Qt6Multimedia/Qt6QFFmpegMediaPluginAdditionalTargetInfo.cmake
+ /usr/lib64/cmake/Qt6Multimedia/Qt6QFFmpegMediaPluginConfig.cmake
+ /usr/lib64/cmake/Qt6Multimedia/Qt6QFFmpegMediaPluginTargets-relwithdebinfo.cmake
+ /usr/lib64/cmake/Qt6Multimedia/Qt6QFFmpegMediaPluginTargets.cmake
+ /usr/lib64/cmake/Qt6Multimedia/Qt6QFFmpegMediaPluginTargetsPrecheck.cmake
+ /usr/lib64/cmake/Qt6Multimedia/Qt6QGstreamerMediaPluginAdditionalTargetInfo.cmake
+ /usr/lib64/cmake/Qt6Multimedia/Qt6QGstreamerMediaPluginConfig.cmake
+ /usr/lib64/cmake/Qt6Multimedia/Qt6QGstreamerMediaPluginTargets-relwithdebinfo.cmake
+ /usr/lib64/cmake/Qt6Multimedia/Qt6QGstreamerMediaPluginTargets.cmake
+ /usr/lib64/cmake/Qt6Multimedia/Qt6QGstreamerMediaPluginTargetsPrecheck.cmake
+ /usr/lib64/cmake/Qt6MultimediaWidgets/Qt6MultimediaWidgetsAdditionalTargetInfo.cmake
+ /usr/lib64/cmake/Qt6MultimediaWidgets/Qt6MultimediaWidgetsConfig.cmake
+ /usr/lib64/cmake/Qt6MultimediaWidgets/Qt6MultimediaWidgetsConfigVersion.cmake
+ /usr/lib64/cmake/Qt6MultimediaWidgets/Qt6MultimediaWidgetsConfigVersionImpl.cmake
+ /usr/lib64/cmake/Qt6MultimediaWidgets/Qt6MultimediaWidgetsDependencies.cmake
+ /usr/lib64/cmake/Qt6MultimediaWidgets/Qt6MultimediaWidgetsTargets-relwithdebinfo.cmake
+ /usr/lib64/cmake/Qt6MultimediaWidgets/Qt6MultimediaWidgetsTargets.cmake
+ /usr/lib64/cmake/Qt6MultimediaWidgets/Qt6MultimediaWidgetsTargetsPrecheck.cmake
+ /usr/lib64/cmake/Qt6MultimediaWidgets/Qt6MultimediaWidgetsVersionlessAliasTargets.cmake
+ /usr/lib64/cmake/Qt6Network/Qt6NetworkAdditionalTargetInfo.cmake
+ /usr/lib64/cmake/Qt6Network/Qt6NetworkConfig.cmake
+ /usr/lib64/cmake/Qt6Network/Qt6NetworkConfigVersion.cmake
+ /usr/lib64/cmake/Qt6Network/Qt6NetworkConfigVersionImpl.cmake
+ /usr/lib64/cmake/Qt6Network/Qt6NetworkDependencies.cmake
+ /usr/lib64/cmake/Qt6Network/Qt6NetworkPlugins.cmake
+ /usr/lib64/cmake/Qt6Network/Qt6NetworkTargets-relwithdebinfo.cmake
+ /usr/lib64/cmake/Qt6Network/Qt6NetworkTargets.cmake
+ /usr/lib64/cmake/Qt6Network/Qt6NetworkTargetsPrecheck.cmake
+ /usr/lib64/cmake/Qt6Network/Qt6NetworkVersionlessAliasTargets.cmake
+ /usr/lib64/cmake/Qt6Network/Qt6QConnManNetworkInformationPluginAdditionalTargetInfo.cmake
+ /usr/lib64/cmake/Qt6Network/Qt6QConnManNetworkInformationPluginConfig.cmake
+ /usr/lib64/cmake/Qt6Network/Qt6QConnManNetworkInformationPluginTargets-relwithdebinfo.cmake
+ /usr/lib64/cmake/Qt6Network/Qt6QConnManNetworkInformationPluginTargets.cmake
+ /usr/lib64/cmake/Qt6Network/Qt6QConnManNetworkInformationPluginTargetsPrecheck.cmake
+ /usr/lib64/cmake/Qt6Network/Qt6QGlibNetworkInformationPluginAdditionalTargetInfo.cmake
+ /usr/lib64/cmake/Qt6Network/Qt6QGlibNetworkInformationPluginConfig.cmake
+ /usr/lib64/cmake/Qt6Network/Qt6QGlibNetworkInformationPluginTargets-relwithdebinfo.cmake
+ /usr/lib64/cmake/Qt6Network/Qt6QGlibNetworkInformationPluginTargets.cmake
+ /usr/lib64/cmake/Qt6Network/Qt6QGlibNetworkInformationPluginTargetsPrecheck.cmake
+ /usr/lib64/cmake/Qt6Network/Qt6QNetworkManagerNetworkInformationPluginAdditionalTargetInfo.cmake
+ /usr/lib64/cmake/Qt6Network/Qt6QNetworkManagerNetworkInformationPluginConfig.cmake
+ /usr/lib64/cmake/Qt6Network/Qt6QNetworkManagerNetworkInformationPluginTargets-relwithdebinfo.cmake
+ /usr/lib64/cmake/Qt6Network/Qt6QNetworkManagerNetworkInformationPluginTargets.cmake
+ /usr/lib64/cmake/Qt6Network/Qt6QNetworkManagerNetworkInformationPluginTargetsPrecheck.cmake
+ /usr/lib64/cmake/Qt6Network/Qt6QTlsBackendCertOnlyPluginAdditionalTargetInfo.cmake
+ /usr/lib64/cmake/Qt6Network/Qt6QTlsBackendCertOnlyPluginConfig.cmake
+ /usr/lib64/cmake/Qt6Network/Qt6QTlsBackendCertOnlyPluginTargets-relwithdebinfo.cmake
+ /usr/lib64/cmake/Qt6Network/Qt6QTlsBackendCertOnlyPluginTargets.cmake
+ /usr/lib64/cmake/Qt6Network/Qt6QTlsBackendCertOnlyPluginTargetsPrecheck.cmake
+ /usr/lib64/cmake/Qt6Network/Qt6QTlsBackendOpenSSLPluginAdditionalTargetInfo.cmake
+ /usr/lib64/cmake/Qt6Network/Qt6QTlsBackendOpenSSLPluginConfig.cmake
+ /usr/lib64/cmake/Qt6Network/Qt6QTlsBackendOpenSSLPluginTargets-relwithdebinfo.cmake
+ /usr/lib64/cmake/Qt6Network/Qt6QTlsBackendOpenSSLPluginTargets.cmake
+ /usr/lib64/cmake/Qt6Network/Qt6QTlsBackendOpenSSLPluginTargetsPrecheck.cmake
  /usr/lib64/cmake/Qt6Widgets/Qt6WidgetsAdditionalTargetInfo.cmake
  /usr/lib64/cmake/Qt6Widgets/Qt6WidgetsConfig.cmake
  /usr/lib64/cmake/Qt6Widgets/Qt6WidgetsConfigVersion.cmake

@@ -342,4 +342,20 @@ CMakeFiles/vyuplusplus.dir/main.cpp.o: \
  /usr/include/qt6/QtGui/qfontmetrics.h /usr/include/qt6/QtGui/qfontinfo.h \
  /usr/include/qt6/QtGui/qfontvariableaxis.h \
  /usr/include/qt6/QtWidgets/qsizepolicy.h \
- /usr/include/qt6/QtWidgets/qtabwidget.h
+ /usr/include/qt6/QtWidgets/qtabwidget.h \
+ /usr/include/qt6/QtMultimedia/QMediaPlayer \
+ /usr/include/qt6/QtMultimedia/qmediaplayer.h \
+ /usr/include/qt6/QtCore/qurl.h \
+ /usr/include/qt6/QtMultimedia/qtmultimediaglobal.h \
+ /usr/include/qt6/QtMultimedia/qtmultimedia-config.h \
+ /usr/include/qt6/QtMultimedia/qtmultimediaexports.h \
+ /usr/include/qt6/QtMultimedia/qtaudio.h \
+ /usr/include/qt6/QtMultimedia/qaudio.h \
+ /usr/include/qt6/QtMultimedia/QAudioOutput \
+ /usr/include/qt6/QtMultimedia/qaudiooutput.h \
+ /home/S4MMY/Project/C++\ Mini\ Project/vyuplusplus/src/video/VideoPlayer.h \
+ /usr/include/qt6/QtCore/QObject /usr/include/qt6/QtCore/QString \
+ /usr/include/qt6/QtMultimediaWidgets/QVideoWidget \
+ /usr/include/qt6/QtMultimediaWidgets/qvideowidget.h \
+ /usr/include/qt6/QtMultimediaWidgets/qtmultimediawidgetsglobal.h \
+ /usr/include/qt6/QtMultimediaWidgets/qtmultimediawidgetsexports.h

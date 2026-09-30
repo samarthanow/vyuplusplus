@@ -11,6 +11,7 @@
 
 #include <QtCore/QVariant>
 #include <QtGui/QAction>
+#include <QtMultimediaWidgets/QVideoWidget>
 #include <QtWidgets/QApplication>
 #include <QtWidgets/QFrame>
 #include <QtWidgets/QHBoxLayout>
@@ -56,7 +57,7 @@ public:
     QHBoxLayout *bottomLayout;
     QFrame *videoFRame;
     QVBoxLayout *videoLayout;
-    QLabel *videoDisplay;
+    QVideoWidget *videoDisplay;
     QHBoxLayout *videoControlsLayout;
     QPushButton *playButton;
     QPushButton *stopButton;
@@ -115,91 +116,91 @@ public:
             MainWindow->setObjectName("MainWindow");
         MainWindow->resize(1200, 760);
         MainWindow->setStyleSheet(QString::fromUtf8("QMainWindow, QWidget#centralwidget {\n"
-"    background-color: #0F172A;\n"
-"    color: #E5E7EB;\n"
-"}\n"
-"QFrame#videoFRame, QFrame#annotationFrame, QFrame#timelineFrame, QFrame#layersFrame {\n"
-"    background-color: #1B2A47;\n"
-"    border: 1px solid #263A5C;\n"
-"    border-radius: 8px;\n"
-"}\n"
-"QLabel#videoDisplay {\n"
-"    background-color: #0B1220;\n"
-"    color: #64748B;\n"
-"    border: 1px solid #263A5C;\n"
-"    border-radius: 6px;\n"
-"}\n"
-"QLabel#panelTitle {\n"
-"    color: #F8FAFC;\n"
-"    font-size: 13px;\n"
-"    font-weight: bold;\n"
-"}\n"
-"QLabel#timestampLabel, QLabel#timelineTimeLabel {\n"
-"    color: #CBD5E1;\n"
-"    font-size: 12px;\n"
-"}\n"
-"QPushButton {\n"
-"    background-color: #263A5C;\n"
-"    color: #F8FAFC;\n"
-"    border: 1px solid #344D73;\n"
-"    border-radius: 5px;\n"
-"    padding: 5px 10px;\n"
-"}\n"
-"QPushButton:hover {\n"
-"    background-color: #314A70;\n"
-"}\n"
-"QPushButton:pressed {\n"
-"    background-color: #16253E;\n"
-"}\n"
-"QPushButton#playButton {\n"
-"    font-size: 15px;\n"
-""
-                        "    font-weight: bold;\n"
-"}\n"
-"QSlider::groove:horizontal {\n"
-"    height: 5px;\n"
-"    background: #263A5C;\n"
-"    border-radius: 2px;\n"
-"}\n"
-"QSlider::handle:horizontal {\n"
-"    width: 12px;\n"
-"    margin: -4px 0;\n"
-"    background: #7DA2D8;\n"
-"    border-radius: 6px;\n"
-"}\n"
-"QLineEdit, QComboBox, QSpinBox {\n"
-"    background-color: #0F172A;\n"
-"    color: #E5E7EB;\n"
-"    border: 1px solid #344D73;\n"
-"    border-radius: 4px;\n"
-"    padding: 4px;\n"
-"}\n"
-"QTableWidget, QListWidget {\n"
-"    background-color: #101C31;\n"
-"    color: #E5E7EB;\n"
-"    border: 1px solid #263A5C;\n"
-"    border-radius: 5px;\n"
-"    gridline-color: #263A5C;\n"
-"}\n"
-"QHeaderView::section {\n"
-"    background-color: #16253E;\n"
-"    color: #CBD5E1;\n"
-"    border: none;\n"
-"    padding: 5px;\n"
-"}\n"
-"QListWidget::item:selected, QTableWidget::item:selected {\n"
-"    background-color: #29456D;\n"
-"}\n"
-"QFrame#timelineCanvas {\n"
-"    background-color: #101C31;\n"
-"    border: 1px solid #263A5C;\n"
-"    border-radius"
-                        ": 5px;\n"
-"}\n"
-"QFrame#annotationToolbar {\n"
-"    background-color: transparent;\n"
-"    border: none;\n"
-"}"));
+"        background-color: #0F172A;\n"
+"        color: #E5E7EB;\n"
+"    }\n"
+"    QFrame#videoFRame, QFrame#annotationFrame, QFrame#timelineFrame, QFrame#layersFrame {\n"
+"        background-color: #1B2A47;\n"
+"        border: 1px solid #263A5C;\n"
+"        border-radius: 8px;\n"
+"    }\n"
+"    QLabel#videoDisplay, QVideoWidget#videoDisplay {\n"
+"        background-color: #0B1220;\n"
+"        color: #64748B;\n"
+"        border: 1px solid #263A5C;\n"
+"        border-radius: 6px;\n"
+"    }\n"
+"    QLabel#panelTitle {\n"
+"        color: #F8FAFC;\n"
+"        font-size: 13px;\n"
+"        font-weight: bold;\n"
+"    }\n"
+"    QLabel#timestampLabel, QLabel#timelineTimeLabel {\n"
+"        color: #CBD5E1;\n"
+"        font-size: 12px;\n"
+"    }\n"
+"    QPushButton {\n"
+"        background-color: #263A5C;\n"
+"        color: #F8FAFC;\n"
+"        border: 1px solid #344D73;\n"
+"        border-radius: 5px;\n"
+"        padding: 5px 10px;\n"
+"    }\n"
+"    QPushButton:hover {\n"
+"        "
+                        "background-color: #314A70;\n"
+"    }\n"
+"    QPushButton:pressed {\n"
+"        background-color: #16253E;\n"
+"    }\n"
+"    QPushButton#playButton {\n"
+"        font-size: 15px;\n"
+"        font-weight: bold;\n"
+"    }\n"
+"    QSlider::groove:horizontal {\n"
+"        height: 5px;\n"
+"        background: #263A5C;\n"
+"        border-radius: 2px;\n"
+"    }\n"
+"    QSlider::handle:horizontal {\n"
+"        width: 12px;\n"
+"        margin: -4px 0;\n"
+"        background: #7DA2D8;\n"
+"        border-radius: 6px;\n"
+"    }\n"
+"    QLineEdit, QComboBox, QSpinBox {\n"
+"        background-color: #0F172A;\n"
+"        color: #E5E7EB;\n"
+"        border: 1px solid #344D73;\n"
+"        border-radius: 4px;\n"
+"        padding: 4px;\n"
+"    }\n"
+"    QTableWidget, QListWidget {\n"
+"        background-color: #101C31;\n"
+"        color: #E5E7EB;\n"
+"        border: 1px solid #263A5C;\n"
+"        border-radius: 5px;\n"
+"        gridline-color: #263A5C;\n"
+"    }\n"
+"    QHeaderView::section {\n"
+"        background-color: #16253E"
+                        ";\n"
+"        color: #CBD5E1;\n"
+"        border: none;\n"
+"        padding: 5px;\n"
+"    }\n"
+"    QListWidget::item:selected, QTableWidget::item:selected {\n"
+"        background-color: #29456D;\n"
+"    }\n"
+"    QFrame#timelineCanvas {\n"
+"        background-color: #101C31;\n"
+"        border: 1px solid #263A5C;\n"
+"        border-radius: 5px;\n"
+"    }\n"
+"    QFrame#annotationToolbar {\n"
+"        background-color: transparent;\n"
+"        border: none;\n"
+"    }"));
         actionNew_Project = new QAction(MainWindow);
         actionNew_Project->setObjectName("actionNew_Project");
         actionOpen_Project = new QAction(MainWindow);
@@ -253,14 +254,13 @@ public:
         videoLayout->setSpacing(6);
         videoLayout->setObjectName("videoLayout");
         videoLayout->setContentsMargins(8, 8, 8, 8);
-        videoDisplay = new QLabel(videoFRame);
+        videoDisplay = new QVideoWidget(videoFRame);
         videoDisplay->setObjectName("videoDisplay");
         QSizePolicy sizePolicy(QSizePolicy::Policy::Expanding, QSizePolicy::Policy::Expanding);
         sizePolicy.setHorizontalStretch(0);
         sizePolicy.setVerticalStretch(1);
         sizePolicy.setHeightForWidth(videoDisplay->sizePolicy().hasHeightForWidth());
         videoDisplay->setSizePolicy(sizePolicy);
-        videoDisplay->setAlignment(Qt::AlignCenter);
 
         videoLayout->addWidget(videoDisplay);
 
@@ -521,25 +521,25 @@ public:
         menubar->setObjectName("menubar");
         menubar->setGeometry(QRect(0, 0, 1200, 30));
         menubar->setStyleSheet(QString::fromUtf8("QMenuBar {\n"
-"    background-color: #080C12;\n"
-"    color: #FFFFFF;\n"
-"    border: none;\n"
-"}\n"
-"QMenuBar::item {\n"
-"    background-color: transparent;\n"
-"    padding: 6px 10px;\n"
-"}\n"
-"QMenuBar::item:selected {\n"
-"    background-color: #1B2A47;\n"
-"}\n"
-"QMenu {\n"
-"    background-color: #101C31;\n"
-"    color: #F8FAFC;\n"
-"    border: 1px solid #263A5C;\n"
-"}\n"
-"QMenu::item:selected {\n"
-"    background-color: #29456D;\n"
-"}"));
+"        background-color: #080C12;\n"
+"        color: #FFFFFF;\n"
+"        border: none;\n"
+"    }\n"
+"    QMenuBar::item {\n"
+"        background-color: transparent;\n"
+"        padding: 6px 10px;\n"
+"    }\n"
+"    QMenuBar::item:selected {\n"
+"        background-color: #1B2A47;\n"
+"    }\n"
+"    QMenu {\n"
+"        background-color: #101C31;\n"
+"        color: #F8FAFC;\n"
+"        border: 1px solid #263A5C;\n"
+"    }\n"
+"    QMenu::item:selected {\n"
+"        background-color: #29456D;\n"
+"    }"));
         menuVYU = new QMenu(menubar);
         menuVYU->setObjectName("menuVYU");
         menuFIle = new QMenu(menubar);
@@ -605,7 +605,6 @@ public:
         actiondocumentation->setText(QCoreApplication::translate("MainWindow", "Documentation", nullptr));
         actionAbout_Vyu->setText(QCoreApplication::translate("MainWindow", "About vyu++", nullptr));
         actionExit->setText(QCoreApplication::translate("MainWindow", "Exit", nullptr));
-        videoDisplay->setText(QCoreApplication::translate("MainWindow", "No video loaded", nullptr));
 #if QT_CONFIG(tooltip)
         playButton->setToolTip(QCoreApplication::translate("MainWindow", "Play / Pause", nullptr));
 #endif // QT_CONFIG(tooltip)

@@ -203,6 +203,30 @@ main.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/vyuplusplus.dir/build.make CMakeFiles/vyuplusplus.dir/main.cpp.s
 .PHONY : main.cpp.s
 
+src/video/VideoPlayer.o: src/video/VideoPlayer.cpp.o
+.PHONY : src/video/VideoPlayer.o
+
+# target to build an object file
+src/video/VideoPlayer.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/vyuplusplus.dir/build.make CMakeFiles/vyuplusplus.dir/src/video/VideoPlayer.cpp.o
+.PHONY : src/video/VideoPlayer.cpp.o
+
+src/video/VideoPlayer.i: src/video/VideoPlayer.cpp.i
+.PHONY : src/video/VideoPlayer.i
+
+# target to preprocess a source file
+src/video/VideoPlayer.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/vyuplusplus.dir/build.make CMakeFiles/vyuplusplus.dir/src/video/VideoPlayer.cpp.i
+.PHONY : src/video/VideoPlayer.cpp.i
+
+src/video/VideoPlayer.s: src/video/VideoPlayer.cpp.s
+.PHONY : src/video/VideoPlayer.s
+
+# target to generate assembly for a file
+src/video/VideoPlayer.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/vyuplusplus.dir/build.make CMakeFiles/vyuplusplus.dir/src/video/VideoPlayer.cpp.s
+.PHONY : src/video/VideoPlayer.cpp.s
+
 vyuplusplus_autogen/mocs_compilation.o: vyuplusplus_autogen/mocs_compilation.cpp.o
 .PHONY : vyuplusplus_autogen/mocs_compilation.o
 
@@ -244,6 +268,9 @@ help:
 	@echo "... main.o"
 	@echo "... main.i"
 	@echo "... main.s"
+	@echo "... src/video/VideoPlayer.o"
+	@echo "... src/video/VideoPlayer.i"
+	@echo "... src/video/VideoPlayer.s"
 	@echo "... vyuplusplus_autogen/mocs_compilation.o"
 	@echo "... vyuplusplus_autogen/mocs_compilation.i"
 	@echo "... vyuplusplus_autogen/mocs_compilation.s"

@@ -1,5 +1,6 @@
 /home/S4MMY/Project/C++\ Mini\ Project/vyuplusplus/build/vyuplusplus_autogen/EWIEGA46WW/moc_MainWindow.cpp: /home/S4MMY/Project/C++\ Mini\ Project/vyuplusplus/MainWindow.h \
   /home/S4MMY/Project/C++\ Mini\ Project/vyuplusplus/build/vyuplusplus_autogen/moc_predefs.h \
+  /home/S4MMY/Project/C++\ Mini\ Project/vyuplusplus/src/video/VideoPlayer.h \
   /usr/include/alloca.h \
   /usr/include/asm-generic/bitsperlong.h \
   /usr/include/asm-generic/errno-base.h \
@@ -270,6 +271,8 @@
   /usr/include/linux/types.h \
   /usr/include/locale.h \
   /usr/include/pthread.h \
+  /usr/include/qt6/QtCore/QObject \
+  /usr/include/qt6/QtCore/QString \
   /usr/include/qt6/QtCore/q17memory.h \
   /usr/include/qt6/QtCore/q20bit.h \
   /usr/include/qt6/QtCore/q20functional.h \
@@ -393,6 +396,7 @@
   /usr/include/qt6/QtCore/qtversionchecks.h \
   /usr/include/qt6/QtCore/qtypeinfo.h \
   /usr/include/qt6/QtCore/qtypes.h \
+  /usr/include/qt6/QtCore/qurl.h \
   /usr/include/qt6/QtCore/qutf8stringview.h \
   /usr/include/qt6/QtCore/qvariant.h \
   /usr/include/qt6/QtCore/qvarlengtharray.h \
@@ -424,6 +428,19 @@
   /usr/include/qt6/QtGui/qtguiglobal.h \
   /usr/include/qt6/QtGui/qtransform.h \
   /usr/include/qt6/QtGui/qwindowdefs.h \
+  /usr/include/qt6/QtMultimedia/QAudioOutput \
+  /usr/include/qt6/QtMultimedia/QMediaPlayer \
+  /usr/include/qt6/QtMultimedia/qaudio.h \
+  /usr/include/qt6/QtMultimedia/qaudiooutput.h \
+  /usr/include/qt6/QtMultimedia/qmediaplayer.h \
+  /usr/include/qt6/QtMultimedia/qtaudio.h \
+  /usr/include/qt6/QtMultimedia/qtmultimedia-config.h \
+  /usr/include/qt6/QtMultimedia/qtmultimediaexports.h \
+  /usr/include/qt6/QtMultimedia/qtmultimediaglobal.h \
+  /usr/include/qt6/QtMultimediaWidgets/QVideoWidget \
+  /usr/include/qt6/QtMultimediaWidgets/qtmultimediawidgetsexports.h \
+  /usr/include/qt6/QtMultimediaWidgets/qtmultimediawidgetsglobal.h \
+  /usr/include/qt6/QtMultimediaWidgets/qvideowidget.h \
   /usr/include/qt6/QtWidgets/QMainWindow \
   /usr/include/qt6/QtWidgets/qmainwindow.h \
   /usr/include/qt6/QtWidgets/qsizepolicy.h \

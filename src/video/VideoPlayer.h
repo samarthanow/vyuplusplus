@@ -1,18 +1,38 @@
 #ifndef VIDEOPLAYER_H
 #define VIDEOPLAYER_H
-#include <string>
-class VideoPlayer {
+
+#include <QObject>
+#include <QString>
+#include <QMediaPlayer>
+#include <QAudioOutput>
+#include <QVideoWidget>
+
+class VideoPlayer : public QObject
+{
+    Q_OBJECT
+
 public:
-    VideoPlayer();
-    ~VideoPlayer();
-    bool loadVideo(const std::string& filePath);
+    explicit VideoPlayer(QObject *parent = nullptr);
+
+    void setVideoOutput(QVideoWidget *videoWidget);
+
+    bool loadVideo(const QString &filePath);
+
     void play();
     void pause();
-    void seek(double seconds);
-    double getCurrentTimestamp() const;
+    void stop();
+    void seek(qint64 position);
+
+    qint64 position() const;
+    qint64 duration() const;
+
+signals:
+    void positionChanged(qint64 position);
+    void durationChanged(qint64 duration);
+
 private:
-    std::string currentFilePath;
-    double currentTimestamp;
-    bool isPlaying;
+    QMediaPlayer *m_mediaPlayer;
+    QAudioOutput *m_audioOutput;
 };
-#endif 
+
+#endif

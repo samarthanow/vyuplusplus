@@ -11,6 +11,7 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "" "vyuplusplus_autogen/timestamp" "custom" "vyuplusplus_autogen/deps"
   "/home/S4MMY/Project/C++ Mini Project/vyuplusplus/MainWindow.cpp" "CMakeFiles/vyuplusplus.dir/MainWindow.cpp.o" "gcc" "CMakeFiles/vyuplusplus.dir/MainWindow.cpp.o.d"
   "/home/S4MMY/Project/C++ Mini Project/vyuplusplus/main.cpp" "CMakeFiles/vyuplusplus.dir/main.cpp.o" "gcc" "CMakeFiles/vyuplusplus.dir/main.cpp.o.d"
+  "/home/S4MMY/Project/C++ Mini Project/vyuplusplus/src/video/VideoPlayer.cpp" "CMakeFiles/vyuplusplus.dir/src/video/VideoPlayer.cpp.o" "gcc" "CMakeFiles/vyuplusplus.dir/src/video/VideoPlayer.cpp.o.d"
   "/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/vyuplusplus_autogen/mocs_compilation.cpp" "CMakeFiles/vyuplusplus.dir/vyuplusplus_autogen/mocs_compilation.cpp.o" "gcc" "CMakeFiles/vyuplusplus.dir/vyuplusplus_autogen/mocs_compilation.cpp.o.d"
   "" "vyuplusplus" "gcc" "CMakeFiles/vyuplusplus.dir/link.d"
   )

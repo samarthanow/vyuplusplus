@@ -331,6 +331,24 @@ CMakeFiles/vyuplusplus.dir/vyuplusplus_autogen/mocs_compilation.cpp.o: \
  /usr/include/qt6/QtWidgets/qsizepolicy.h \
  /usr/include/qt6/QtGui/qcursor.h /usr/include/qt6/QtGui/qbitmap.h \
  /usr/include/qt6/QtWidgets/qtabwidget.h \
+ /usr/include/qt6/QtMultimedia/QMediaPlayer \
+ /usr/include/qt6/QtMultimedia/qmediaplayer.h \
+ /usr/include/qt6/QtCore/qurl.h \
+ /usr/include/qt6/QtMultimedia/qtmultimediaglobal.h \
+ /usr/include/qt6/QtMultimedia/qtmultimedia-config.h \
+ /usr/include/qt6/QtMultimedia/qtmultimediaexports.h \
+ /usr/include/qt6/QtMultimedia/qtaudio.h \
+ /usr/include/qt6/QtMultimedia/qaudio.h \
+ /usr/include/qt6/QtMultimedia/QAudioOutput \
+ /usr/include/qt6/QtMultimedia/qaudiooutput.h \
+ /home/S4MMY/Project/C++\ Mini\ Project/vyuplusplus/build/vyuplusplus_autogen/EWIEGA46WW/../../../src/video/VideoPlayer.h \
+ /usr/include/qt6/QtCore/QObject /usr/include/qt6/QtCore/QString \
+ /usr/include/qt6/QtMultimediaWidgets/QVideoWidget \
+ /usr/include/qt6/QtMultimediaWidgets/qvideowidget.h \
+ /usr/include/qt6/QtMultimediaWidgets/qtmultimediawidgetsglobal.h \
+ /usr/include/qt6/QtMultimediaWidgets/qtmultimediawidgetsexports.h \
  /usr/include/qt6/QtCore/qtmochelpers.h \
  /usr/include/qt6/QtCore/qtmocconstants.h \
- /usr/include/qt6/QtCore/q20algorithm.h
+ /usr/include/qt6/QtCore/q20algorithm.h \
+ /home/S4MMY/Project/C++\ Mini\ Project/vyuplusplus/build/vyuplusplus_autogen/DWCH7LOILJ/moc_VideoPlayer.cpp \
+ /home/S4MMY/Project/C++\ Mini\ Project/vyuplusplus/build/vyuplusplus_autogen/DWCH7LOILJ/../../../src/video/VideoPlayer.h
