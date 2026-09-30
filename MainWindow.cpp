@@ -45,6 +45,11 @@ MainWindow::MainWindow(QWidget *parent)
         &VideoPlayer::durationChanged,
         this,
         &MainWindow::updateDuration);
+    
+    connect(ui->addAnnotationButton,
+            &QPushButton::clicked,
+            this,
+            &MainWindow::handleAddAnnotation);
 }
 
 MainWindow::~MainWindow()
@@ -100,18 +105,47 @@ void MainWindow::seekVideo(int position)
 
 void MainWindow::updatePosition(qint64 position)
 {
-    ui->seekSlider->setValue(static_cast<int>(position));
-
-    qint64 seconds = position / 1000;
-
-    ui->timestampLabel->setText(
-        QString("%1:%2")
-            .arg(seconds / 60, 2, 10, QChar('0'))
-            .arg(seconds % 60, 2, 10, QChar('0'))
-    );
+        if (!ui->seekSlider->isSliderDown()) {
+        ui->seekSlider->setValue(static_cast<int>(position));
+    }
+    qint64 totalSeconds = position / 1000;
+    qint64 hours = totalSeconds / 3600;
+    qint64 minutes = (totalSeconds % 3600) / 60;
+    qint64 seconds = totalSeconds % 60;
+    qint64 milliseconds = position % 1000;
+    QString timestampStr;
+    if (hours > 0) {
+        timestampStr = QString("%1:%2:%3")
+            .arg(hours, 2, 10, QChar('0'))
+            .arg(minutes, 2, 10, QChar('0'))
+            .arg(seconds, 2, 10, QChar('0'));
+    } else {
+        timestampStr = QString("%1:%2.%3")
+            .arg(minutes, 2, 10, QChar('0'))
+            .arg(seconds, 2, 10, QChar('0'))
+            .arg(milliseconds, 3, 10, QChar('0'));
+    }
+    ui->timestampLabel->setText(timestampStr);
 }
 
 void MainWindow::updateDuration(qint64 duration)
 {
     ui->seekSlider->setRange(0, static_cast<int>(duration));
+}
+
+void MainWindow::handleAddAnnotation()
+{
+        qint64 currentPos = videoPlayer->position(); 
+    qint64 totalSeconds = currentPos / 1000;
+    qint64 minutes = totalSeconds / 60;
+    qint64 seconds = totalSeconds % 60;
+    qint64 milliseconds = currentPos % 1000;
+    QString timeStr = QString("%1:%2.%3")
+        .arg(minutes, 2, 10, QChar('0'))
+        .arg(seconds, 2, 10, QChar('0'))
+        .arg(milliseconds, 3, 10, QChar('0'));
+    int row = ui->annotationTable->rowCount();
+    ui->annotationTable->insertRow(row);
+    ui->annotationTable->setItem(row, 0, new QTableWidgetItem("Annotation " + QString::number(row + 1)));
+    ui->annotationTable->setItem(row, 1, new QTableWidgetItem(timeStr));
 }
