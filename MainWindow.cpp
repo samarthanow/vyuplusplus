@@ -115,7 +115,7 @@ void MainWindow::seekVideo(int position)
 
 void MainWindow::updatePosition(qint64 position)
 {
-        if (!ui->seekSlider->isSliderDown()) {
+    if (!ui->seekSlider->isSliderDown()) {
         ui->seekSlider->setValue(static_cast<int>(position));
     }
     qint64 totalSeconds = position / 1000;
@@ -143,7 +143,7 @@ void MainWindow::updateDuration(qint64 duration)
     ui->seekSlider->setRange(0, static_cast<int>(duration));
 }
 
-// Helper function (agar pehle se nahi hai)
+// Helper function to format timestamp
 QString formatTimestamp(qint64 position)
 {
     qint64 totalSeconds = position / 1000;
@@ -182,26 +182,10 @@ void MainWindow::handleAddAnnotation()
     }
     QString startStr = formatTimestamp(currentStartTime);
     QString endStr = formatTimestamp(currentEndTime);
+    
     int row = ui->annotationTable->rowCount();
     ui->annotationTable->insertRow(row);
     ui->annotationTable->setItem(row, 0, new QTableWidgetItem("Annotation " + QString::number(row + 1)));
     ui->annotationTable->setItem(row, 1, new QTableWidgetItem(startStr));
     ui->annotationTable->setItem(row, 2, new QTableWidgetItem(endStr));
-}
-
-void MainWindow::handleAddAnnotation()
-{
-        qint64 currentPos = videoPlayer->position(); 
-    qint64 totalSeconds = currentPos / 1000;
-    qint64 minutes = totalSeconds / 60;
-    qint64 seconds = totalSeconds % 60;
-    qint64 milliseconds = currentPos % 1000;
-    QString timeStr = QString("%1:%2.%3")
-        .arg(minutes, 2, 10, QChar('0'))
-        .arg(seconds, 2, 10, QChar('0'))
-        .arg(milliseconds, 3, 10, QChar('0'));
-    int row = ui->annotationTable->rowCount();
-    ui->annotationTable->insertRow(row);
-    ui->annotationTable->setItem(row, 0, new QTableWidgetItem("Annotation " + QString::number(row + 1)));
-    ui->annotationTable->setItem(row, 1, new QTableWidgetItem(timeStr));
 }
