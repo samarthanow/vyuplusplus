@@ -80,6 +80,9 @@
         border-radius: 5px;
         gridline-color: #263A5C;
     }
+    QTableWidget {
+        alternate-background-color: #14223A;
+    }
     QHeaderView::section {
         background-color: #16253E;
         color: #CBD5E1;
@@ -263,24 +266,55 @@
                 <number>3</number>
             </property>
             <attribute name="horizontalHeaderStretchLastSection">
-                <bool>true</bool>
+                <bool>false</bool>
             </attribute>
             <column>
                 <property name="text">
-                <string>Field</string>
+                <string>Annotation</string>
                 </property>
             </column>
             <column>
                 <property name="text">
-                <string>Value</string>
+                <string>Start</string>
                 </property>
             </column>
             <column>
                 <property name="text">
-                <string>Time</string>
+                <string>End</string>
                 </property>
             </column>
             </widget>
+            </item>
+            <item>
+            <layout class="QHBoxLayout" name="annotationSelectionLayout">
+                <item>
+                <widget class="QLabel" name="startTimeValueLabel">
+                    <property name="text">
+                    <string>Start: Not set</string>
+                    </property>
+                </widget>
+                </item>
+                <item>
+                <spacer name="annotationSelectionSpacer">
+                    <property name="orientation">
+                    <enum>Qt::Horizontal</enum>
+                    </property>
+                    <property name="sizeHint" stdset="0">
+                    <size>
+                    <width>24</width>
+                    <height>20</height>
+                    </size>
+                    </property>
+                </spacer>
+                </item>
+                <item>
+                <widget class="QLabel" name="endTimeValueLabel">
+                    <property name="text">
+                    <string>End: Not set</string>
+                    </property>
+                </widget>
+                </item>
+            </layout>
             </item>
             <item>
             <widget class="QFrame" name="annotationToolbar">
@@ -399,100 +433,18 @@
                 <number>8</number>
                 </property>
                 <item>
-                <layout class="QHBoxLayout" name="timeRulerLayout">
-                <item>
-                <widget class="QLabel" name="time0Label">
-                    <property name="text">
-                    <string>0:00</string>
-                    </property>
-                </widget>
-                </item>
-                <item>
-                <spacer name="rulerSpacer1">
-                    <property name="orientation">
-                    <enum>Qt::Horizontal</enum>
-                    </property>
-                    <property name="sizeHint" stdset="0">
+                <widget class="QWidget" name="timelinePlaceholder">
+                <property name="minimumSize">
                     <size>
                     <width>0</width>
-                    <height>0</height>
+                    <height>100</height>
                     </size>
-                    </property>
-                </spacer>
-                </item>
-                <item>
-                <widget class="QLabel" name="time1Label">
-                    <property name="text">
-                    <string>0:30</string>
-                    </property>
-                </widget>
-                </item>
-                <item>
-                <spacer name="rulerSpacer2">
-                    <property name="orientation">
-                    <enum>Qt::Horizontal</enum>
-                    </property>
-                    <property name="sizeHint" stdset="0">
-                    <size>
-                    <width>0</width>
-                    <height>0</height>
-                    </size>
-                    </property>
-                </spacer>
-                </item>
-                <item>
-                <widget class="QLabel" name="time2Label">
-                    <property name="text">
-                    <string>1:00</string>
-                    </property>
-                </widget>
-                </item>
-                <item>
-                <spacer name="rulerSpacer3">
-                    <property name="orientation">
-                    <enum>Qt::Horizontal</enum>
-                    </property>
-                    <property name="sizeHint" stdset="0">
-                    <size>
-                    <width>0</width>
-                    <height>0</height>
-                    </size>
-                    </property>
-                </spacer>
-                </item>
-                <item>
-                <widget class="QLabel" name="time3Label">
-                    <property name="text">
-                    <string>1:30</string>
-                    </property>
-                </widget>
-                </item>
-                <item>
-                <spacer name="rulerSpacer4">
-                    <property name="orientation">
-                    <enum>Qt::Horizontal</enum>
-                    </property>
-                    <property name="sizeHint" stdset="0">
-                    <size>
-                    <width>0</width>
-                    <height>0</height>
-                    </size>
-                    </property>
-                </spacer>
-                </item>
-                <item>
-                <widget class="QLabel" name="time4Label">
-                    <property name="text">
-                    <string>2:00</string>
-                    </property>
-                </widget>
-                </item>
-                </layout>
-                </item>
-                <item>
-                <widget class="QListWidget" name="timelineList">
-                <property name="alternatingRowColors">
-                <bool>false</bool>
+                </property>
+                <property name="sizePolicy">
+                    <sizepolicy hsizetype="Expanding" vsizetype="Expanding">
+                    <horstretch>1</horstretch>
+                    <verstretch>1</verstretch>
+                    </sizepolicy>
                 </property>
                 </widget>
                 </item>

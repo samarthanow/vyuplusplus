@@ -18,6 +18,8 @@ qt_add_executable(vyuplusplus
     MainWindow.cpp
     MainWindow.h
     src/ui/mainwindow.ui
+    src/timeline/TimelineWidget.cpp
+    src/timeline/TimelineWidget.h
     src/video/VideoPlayer.cpp
     src/video/VideoPlayer.h
 )

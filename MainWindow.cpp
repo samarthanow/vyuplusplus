@@ -2,13 +2,49 @@
 #include "ui_mainwindow.h"
 
 #include <QFileDialog>
+#include <QAbstractItemView>
+#include <QHeaderView>
+#include <QLayout>
+#include <QLayoutItem>
+#include <QMessageBox>
+#include <QSignalBlocker>
 
 MainWindow::MainWindow(QWidget *parent)
     : QMainWindow(parent)
     , ui(new Ui::MainWindow)
     , videoPlayer(new VideoPlayer(this))
+    , timelineWidget(new TimelineWidget(this))
 {
     ui->setupUi(this);
+
+    while (QLayoutItem *item = ui->timelineCanvasLayout->takeAt(0)) {
+        if (QLayout *childLayout = item->layout()) {
+            while (QLayoutItem *child = childLayout->takeAt(0)) {
+                if (QWidget *widget = child->widget())
+                    delete widget;
+                delete child;
+            }
+            delete childLayout;
+        } else if (QWidget *widget = item->widget()) {
+            delete widget;
+        }
+        delete item;
+    }
+    ui->timelineCanvasLayout->addWidget(timelineWidget);
+
+    ui->annotationTable->setHorizontalHeaderLabels(
+        {tr("Annotation"), tr("Start"), tr("End")});
+    ui->annotationTable->horizontalHeader()->setSectionResizeMode(0, QHeaderView::Stretch);
+    ui->annotationTable->horizontalHeader()->setSectionResizeMode(1, QHeaderView::Fixed);
+    ui->annotationTable->horizontalHeader()->setSectionResizeMode(2, QHeaderView::Fixed);
+    ui->annotationTable->setColumnWidth(1, 90);
+    ui->annotationTable->setColumnWidth(2, 90);
+    ui->annotationTable->verticalHeader()->setVisible(false);
+    ui->annotationTable->setAlternatingRowColors(true);
+    ui->annotationTable->setEditTriggers(QAbstractItemView::DoubleClicked);
+    ui->annotationTable->verticalHeader()->setDefaultSectionSize(30);
+    ui->startTimeValueLabel->setText(tr("Start: Not set"));
+    ui->endTimeValueLabel->setText(tr("End: Not set"));
 
     // Use the QVideoWidget already created in Qt Designer
     videoPlayer->setVideoOutput(ui->videoDisplay);
@@ -42,6 +78,11 @@ MainWindow::MainWindow(QWidget *parent)
         &MainWindow::updatePosition);
 
     connect(videoPlayer,
+        &VideoPlayer::positionChanged,
+        timelineWidget,
+        &TimelineWidget::setPosition);
+
+    connect(videoPlayer,
         &VideoPlayer::durationChanged,
         this,
         &MainWindow::updateDuration);
@@ -60,6 +101,11 @@ MainWindow::MainWindow(QWidget *parent)
             &QPushButton::clicked,
             this,
             &MainWindow::setEndTime);
+
+        connect(ui->annotationTable,
+            &QTableWidget::itemChanged,
+            this,
+            &MainWindow::handleAnnotationNameChanged);
 }
 
 MainWindow::~MainWindow()
@@ -141,6 +187,7 @@ void MainWindow::updatePosition(qint64 position)
 void MainWindow::updateDuration(qint64 duration)
 {
     ui->seekSlider->setRange(0, static_cast<int>(duration));
+    timelineWidget->setDuration(duration);
 }
 
 // Helper function to format timestamp
@@ -168,24 +215,84 @@ QString formatTimestamp(qint64 position)
 void MainWindow::setStartTime()
 {
     currentStartTime = videoPlayer->position();
+    hasStartTime = true;
+    ui->startTimeValueLabel->setText(tr("Start: %1").arg(formatTimestamp(currentStartTime)));
 }
 
 void MainWindow::setEndTime()
 {
     currentEndTime = videoPlayer->position();
+    hasEndTime = true;
+    ui->endTimeValueLabel->setText(tr("End: %1").arg(formatTimestamp(currentEndTime)));
 }
 
 void MainWindow::handleAddAnnotation()
 {
-    if (currentEndTime < currentStartTime) {
-        currentEndTime = currentStartTime;
+    if (!hasStartTime || !hasEndTime) {
+        QMessageBox::warning(
+            this,
+            tr("Annotation time missing"),
+            tr("Set both Start and End before adding an annotation."));
+        return;
     }
-    QString startStr = formatTimestamp(currentStartTime);
-    QString endStr = formatTimestamp(currentEndTime);
-    
-    int row = ui->annotationTable->rowCount();
+
+    if (currentEndTime <= currentStartTime) {
+        QMessageBox::warning(
+            this,
+            tr("Invalid annotation interval"),
+            tr("End must be later than Start. Set End again at a later position."));
+        return;
+    }
+
+    const QString name = tr("Annotation %1").arg(annotations.size() + 1);
+    annotations.append({name, currentStartTime, currentEndTime});
+    const int row = annotations.size() - 1;
+
+    const QSignalBlocker blocker(ui->annotationTable);
     ui->annotationTable->insertRow(row);
-    ui->annotationTable->setItem(row, 0, new QTableWidgetItem("Annotation " + QString::number(row + 1)));
-    ui->annotationTable->setItem(row, 1, new QTableWidgetItem(startStr));
-    ui->annotationTable->setItem(row, 2, new QTableWidgetItem(endStr));
+    ui->annotationTable->setItem(
+        row, 0,
+        new QTableWidgetItem(name)
+    );
+    auto *startItem = new QTableWidgetItem(formatTimestamp(annotations[row].startTime));
+    startItem->setFlags(startItem->flags() & ~Qt::ItemIsEditable);
+    ui->annotationTable->setItem(row, 1, startItem);
+
+    auto *endItem = new QTableWidgetItem(formatTimestamp(annotations[row].endTime));
+    endItem->setFlags(endItem->flags() & ~Qt::ItemIsEditable);
+    ui->annotationTable->setItem(row, 2, endItem);
+
+    updateTimeline();
+
+    currentStartTime = 0;
+    currentEndTime = 0;
+    hasStartTime = false;
+    hasEndTime = false;
+    ui->startTimeValueLabel->setText(tr("Start: Not set"));
+    ui->endTimeValueLabel->setText(tr("End: Not set"));
+}
+
+void MainWindow::handleAnnotationNameChanged(QTableWidgetItem *item)
+{
+    if (!item || item->column() != 0)
+        return;
+
+    const int row = item->row();
+    if (row < 0 || row >= annotations.size())
+        return;
+
+    QString name = item->text().trimmed();
+    if (name.isEmpty()) {
+        name = tr("Annotation %1").arg(row + 1);
+        const QSignalBlocker blocker(ui->annotationTable);
+        item->setText(name);
+    }
+
+    annotations[row].name = name;
+    updateTimeline();
+}
+
+void MainWindow::updateTimeline()
+{
+    timelineWidget->setAnnotations(annotations);
 }
