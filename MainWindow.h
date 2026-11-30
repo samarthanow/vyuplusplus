@@ -28,11 +28,18 @@ private slots:
     void seekVideo(int position);
     void updatePosition(qint64 position);
     void updateDuration(qint64 duration);
+    void setStartTime();
+    void setEndTime();
+    void handleAddAnnotation();
 
 private:
     Ui::MainWindow *ui;
 
     VideoPlayer *videoPlayer;
+
+
+    qint64 currentStartTime = 0;
+    qint64 currentEndTime = 0;
 };
 
 #endif

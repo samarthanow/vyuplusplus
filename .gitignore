@@ -1,0 +1,26 @@
+# Build directories
+build/
+cmake-build-*/
+
+# Qt generated files
+*_autogen/
+moc_*.cpp
+ui_*.h
+
+# IDE files
+.vscode/
+.idea/
+*.user
+*.suo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Compiled binaries and objects
+*.exe
+*.dll
+*.o
+*.obj
+*.a
+*.lib

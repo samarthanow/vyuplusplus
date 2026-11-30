@@ -1,5 +1,0 @@
-/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/vyuplusplus.dir
-/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/edit_cache.dir
-/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/rebuild_cache.dir
-/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/vyuplusplus_autogen_timestamp_deps.dir
-/home/S4MMY/Project/C++ Mini Project/vyuplusplus/build/CMakeFiles/vyuplusplus_autogen.dir
